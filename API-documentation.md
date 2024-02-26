@@ -1,12 +1,11 @@
 ## SendPDF POST endpoint
-Make a POST request to:
+Send a POST request to:
 
 ```ruby
 /api/v1/sendPDF
 ```
 
-The POST request takes a JSON body with:
-
+The POST request requires a JSON body containing:
 
 * **recipient_list**: An array of recipients containing details of each recipient, including:
   * **message_id**: UUID of message
@@ -23,7 +22,7 @@ The POST request takes a JSON body with:
 * **send_date**: The date and time when the letter should be sent
 * **template_substitution_values**: JSON object with any substitution values to be used in the letters
 
-## Example of POST Request
+### Example of POST Request
 
 ```ruby
 {
