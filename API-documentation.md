@@ -1,8 +1,71 @@
+## SendPDF POST endpoint
+Make a POST request to:
 
-## Endpoint
+```ruby
+/api/v1/sendPDF
+```
+
+The POST request takes a JSON body with:
 
 
+* **recipient_list**: An array of recipients containing details of each recipient, including:
+  * **message_id**: UUID of message
+  * **recipient_identifier**: Recipient's CPR number
+  * **identifier_source**: Identifier source is always "CPR"
+  * **recipient_firstname**: Recipient's first name
+  * **recipient_lastname**: Recipient's last name
+  * **recipient_address**: Street name and house numbering of recipient
+  * **recipient_city**: Recipient's city of residence according to postal code 
+  * **recipient_details**: Recipient's postal code
+  * **recipient_details**: JSON object with any key/value pairs
+* **template_digital**: The string identifier of the digital template to be used to generate letters
+* **template_physical**: The string identifier of the physical template to be used to generate letters
+* **send_date**: The date and time when the letter should be sent
+* **template_substitution_values**: JSON object with any substitution values to be used in the letters
 
-## Example Request
+## Example of POST Request
 
+```ruby
+{
+   "recipient_list":[
+      {
+         "message_id":"23cfcc0f-2cb3-41f0-9888-00bcc49bf8ac",
+         "recipient_identifier":"1234567890",
+         "identifier_source":"CPR",
+         "recipient_firstname":"Niels",
+         "recipient_lastname":"Nielsen",
+         "recipient_address":"Nielsensvej 19",
+         "recipient_city":"Aarhus C",
+         "recipient_postal_code":"8000",
+         "recipient_details":{
+            "detail":"some details...",
+            "detail2":"some other detail..."
+         }
+      },
+      {
+         "message_id":"83cfcc1f-2cb3-41f0-9888-00bcc49bf8ad",
+         "recipient_identifier":"87654321",
+         "identifier_source":"CVR",
+         "recipient_firstname":"Jens",
+         "recipient_lastname":"Jensen",
+         "recipient_address":"Jensensvej 43",
+         "recipient_city":"Aarhus C",
+         "recipient_postal_code":"8000",
+         "recipient_details":{
+            "detail_1":"some detail...",
+            "detail_2":"some other detail..."
+         }
+      }
+   ],
+   "template_digital":"Paamindelse_digital",
+   "template_physical":"Paamindelse_fysisk",
+   "send_date": "21-02-2024 11:12:54 +0100",
+   "template_substitution_values":{
+      "date":"2024-02-21"
+   }
+}
+```
+
+## Authentication
+TLS/mTLS, certificate...
 
