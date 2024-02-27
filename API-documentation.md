@@ -65,6 +65,6 @@ The POST request requires a JSON body containing:
 }
 ```
 
-## Authentication
+### Authentication
 TLS/mTLS, certificate...
 
