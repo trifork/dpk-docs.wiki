@@ -1,4 +1,4 @@
-## SendPDF POST endpoint
+### SendPDF POST endpoint
 Send a POST request to:
 
 ```ruby
