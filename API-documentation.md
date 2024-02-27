@@ -19,7 +19,7 @@ The POST request requires a JSON body containing:
   * **recipient_details**: JSON object with any key/value pairs
 * **template_digital**: The string identifier of the digital template to be used to generate letters
 * **template_physical**: The string identifier of the physical template to be used to generate letters
-* **send_date**: The date and time when the letter should be sent
+* **send_date**: The date and time when the letter should be sent in format "dd-MM-yyyy HH:mm:ss Z" (e.g. "21-02-2024 11:12:54 +0100"),
 * **template_substitution_values**: JSON object with any substitution values to be used in the letters
 
 ### Example of POST Request
