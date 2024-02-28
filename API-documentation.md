@@ -41,20 +41,6 @@ Optional fields can be omitted or left with a blank value.
             "detail":"some details...",
             "detail2":"some other detail..."
          }
-      },
-      {
-         "message_id":"83cfcc1f-2cb3-41f0-9888-00bcc49bf8ad",
-         "recipient_identifier":"87654321",
-         "recipient_identifier_source":"CVR",
-         "recipient_firstname":"Virksomhed",
-         "recipient_lastname":"",
-         "recipient_address":"Produktionsvej 43",
-         "recipient_city":"Aarhus C",
-         "recipient_postal_code":"8000",
-         "recipient_details":{
-            "detail_1":"some detail...",
-            "detail_2":"some other detail..."
-         }
       }
    ],
    "template_digital":"Paamindelse_digital",
