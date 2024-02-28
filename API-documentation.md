@@ -85,7 +85,6 @@ In case of a general validation error, the service responds with a status code `
 {
   "status": "Failed",
   "error_code": "REQUEST_VALIDATION_FAILED",
-  "error_message": "Description of validation error"
 }
 ```
 
@@ -93,13 +92,11 @@ If there's an error with one or multiple recipients, the error message might inc
 ```json
 {
   "status": "Failed",
-  "error_message": "Description of error",
   "error_code": "RECIPIENT_VALIDATION_FAILED",
   "recipient_errors": [
     {
       "message_id": "83cfcc1f-2cb3-41f0-9888-00bcc49bf8ad",
       "error_code": "RECIPIENT_ERROR",
-      "error_message": "Description of recipient-specific error"
     }
   ]
 }
