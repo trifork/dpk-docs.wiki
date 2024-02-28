@@ -31,7 +31,7 @@ Optional fields can be omitted or left with a blank value.
       {
          "message_id":"23cfcc0f-2cb3-41f0-9888-00bcc49bf8ac",
          "recipient_identifier":"1234567890",
-         "identifier_source":"CPR",
+         "recipient_identifier_source":"CPR",
          "recipient_firstname":"Niels",
          "recipient_lastname":"Nielsen",
          "recipient_address":"Nielsensvej 19",
@@ -45,10 +45,10 @@ Optional fields can be omitted or left with a blank value.
       {
          "message_id":"83cfcc1f-2cb3-41f0-9888-00bcc49bf8ad",
          "recipient_identifier":"87654321",
-         "identifier_source":"CVR",
-         "recipient_firstname":"Jens",
-         "recipient_lastname":"Jensen",
-         "recipient_address":"Jensensvej 43",
+         "recipient_identifier_source":"CVR",
+         "recipient_firstname":"Virksomhed",
+         "recipient_lastname":"",
+         "recipient_address":"Produktionsvej 43",
          "recipient_city":"Aarhus C",
          "recipient_postal_code":"8000",
          "recipient_details":{
