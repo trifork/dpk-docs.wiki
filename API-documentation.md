@@ -70,9 +70,10 @@ Optional fields can be omitted or left with a blank value.
 TODO
 
 ### Authentication
-There are two requirements for authenticating with the service.
+To authenticate with the service, two requirements must be met:
 
-* An OCES3 system certificate for the TLS handshake (mutual TLS). This certificate is also used to identify the calling organisation and properly specify the sender to Digital Post/Strålfors. 
-* The calling IP address must be whitelisted by the server.
+1. **OCES3 System Certificate**: This certificate is necessary for the TLS handshake (mutual TLS). Additionally, it identifies the calling organization and ensures proper sender specification to Digital Post/Strålfors.
 
-Both of the above are manual processes and are done by contacting a team member.
+2. **Whitelisted IP Address**: The calling IP address must be whitelisted by the server.
+
+Both of these authentication processes are manual processes and can be completed by contacting a team member.
