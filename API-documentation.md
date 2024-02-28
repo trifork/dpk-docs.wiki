@@ -1,30 +1,31 @@
 ### SendPDF POST endpoint
 Send a POST request to:
 
-```ruby
-/api/v1/sendPDF
-```
+- Test: https://TBD.TEST.TBD/api/v1/sendPDF
+- Prod: https://TBD.PROD.TBD/api/v1/sendPDF
 
 The POST request requires a JSON body containing:
 
 * **recipient_list**: An array of recipients containing details of each recipient, including:
   * **message_id**: UUID of message
   * **recipient_identifier**: Recipient's CPR number
-  * **identifier_source**: Identifier source is always "CPR"
+  * **recipient_identifier_source**: Identifier source, currently only "CPR" is supported [Optional]
   * **recipient_firstname**: Recipient's first name
   * **recipient_lastname**: Recipient's last name
   * **recipient_address**: Street name and house numbering of recipient
-  * **recipient_city**: Recipient's city of residence according to postal code 
-  * **recipient_details**: Recipient's postal code
-  * **recipient_details**: JSON object with any key/value pairs
+  * **recipient_city**: Recipient's city of residence according to postal code, postal district
+  * **recipient_postal_code**: Recipient's postal code
+  * **recipient_details**: Key-value pair with recipient specific details to put on the letter [Optional]
 * **template_digital**: The string identifier of the digital template to be used to generate letters
 * **template_physical**: The string identifier of the physical template to be used to generate letters
-* **send_date**: The date and time when the letter should be sent in format "dd-MM-yyyy HH:mm:ss Z" (e.g. "21-02-2024 11:12:54 +0100")
-* **template_substitution_values**: JSON object with any substitution values to be used in the letters
+* **send_date**: The date and time when the letter should be sent in the format "dd-MM-yyyy HH:mm:ss Z" (e.g. "21-02-2024 11:12:54 +0100"). If not specified, the time of the request is used. [Optional]
+* **template_substitution_values**: Key-value pair with any substitution values to be used in the letters. [Optional]
+
+Optional fields can be omitted or left with a blank value.
 
 ### Example of POST Request
 
-```ruby
+```json
 {
    "recipient_list":[
       {
@@ -64,6 +65,9 @@ The POST request requires a JSON body containing:
    }
 }
 ```
+
+### Response Values
+TODO
 
 ### Authentication
 TLS/mTLS, certificate...
