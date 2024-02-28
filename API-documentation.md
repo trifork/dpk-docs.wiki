@@ -67,7 +67,45 @@ Optional fields can be omitted or left with a blank value.
 ```
 
 ### Response Values
-TODO
+
+The service responds successfully with a status code `201` and a JSON value:
+
+```json
+{
+  "status": "OK",
+  "request_id": "3d0cd52d-7fbb-4e33-8e35-418ed6b834dc"
+}
+```
+
+The `request_id` is a unique identifier assigned by the system to your request.
+
+#### Error Values
+In case of a general validation error, the service responds with a status code `400` and a JSON value as follows:
+```json
+{
+  "status": "Failed",
+  "error_code": "REQUEST_VALIDATION_FAILED",
+  "error_message": "Description of validation error"
+}
+```
+
+If there's an error with one or multiple recipients, the error message might include recipient-specific details:
+```json
+{
+  "status": "Failed",
+  "error_message": "Description of error",
+  "error_code": "RECIPIENT_VALIDATION_FAILED",
+  "recipient_errors": [
+    {
+      "message_id": "83cfcc1f-2cb3-41f0-9888-00bcc49bf8ad",
+      "error_code": "RECIPIENT_ERROR",
+      "error_message": "Description of recipient-specific error"
+    }
+  ]
+}
+```
+
+If an error occurs, the request is wholly denied and nothing will be sent to Digital Post or Strålfors.
 
 ### Authentication
 To authenticate with the service, two requirements must be met:
