@@ -78,7 +78,9 @@ In case of a general validation error, the service responds with a status code `
 }
 ```
 
-The following error codes may be returned by the system:
+*If an error occurs, the request is wholly denied and nothing will be sent to Digital Post or Strålfors.*
+
+The following request error codes may be returned by the system:
 
 | Error Code                     | Description/Reason                                                                              | Status |
 |--------------------------------|-------------------------------------------------------------------------------------------------|:------:|
@@ -105,7 +107,22 @@ If there's an error with one or multiple recipients, the error message might inc
 }
 ```
 
-If an error occurs, the request is wholly denied and nothing will be sent to Digital Post or Strålfors.
+The following recipient error codes may be returned by the system:
+
+| Error Code                               | Description/Reason                                                                       |
+|------------------------------------------|------------------------------------------------------------------------------------------|
+| **INTERNAL_ERROR**                       | An internal error occured while processing the request                                   |
+| **MALFORMED_RECIPIENT_CPR**              | The `recipient_identifier` number did not contain 10 digits                              |
+| **MALFORMED_RECIPIENT_CVR**              | The `recipient_identifier` number did not contain 8 digits                               |
+| **INVALID_RECIPIENT_MESSAGE_ID**         | The `message_id` field was not a valid [UUID](https://www.ietf.org/rfc/rfc4122.txt)      |
+| **INVALID_RECIPIENT_IDENTIFIER_SOURCE**  | The `recipient_identifier_source` field was not `CPR` or `CVR`                           |
+| **INVALID_RECIPIENT_NAME**               | The `recipient_firstname` field was empty for a `CVR` recipient                          |
+| **INVALID_RECIPIENT_FIRST_NAME**         | The `recipient_firstname` field was empty for a `CPR` recipient                          |
+| **INVALID_RECIPIENT_LAST_NAME**          | The `recipient_lastname` field was empty for a `CPR` recipient                           |
+| **INVALID_RECIPIENT_ADDRESS**            | The `recipient_address` field was empty                                                  |
+| **INVALID_RECIPIENT_CITY**               | The `recipient_city` field was empty                                                     |
+| **INVALID_RECIPIENT_POSTAL_CODE**        | The `recipient_postal_code` field was empty                                              |
+| **INVALID_RECIPIENT_CVR_NOT_SUPPORTED**  | The `recipient_identifier_source` was set to `CVR` but sending to `CVR` is not supported |
 
 ### Authentication
 To authenticate with the service, two requirements must be met:
