@@ -49,7 +49,7 @@ If `send_date_time` not specified, the time of the request is used.
    ],
    "template_digital":"Paamindelse_digital",
    "template_physical":"Paamindelse_fysisk",
-   "send_date": "21-02-2024 11:12:54 +0100",
+   "send_date_time": "21-02-2024 11:12:54 +0100",
    "template_substitution_values":{
       "date":"2024-02-21"
    }
@@ -70,13 +70,26 @@ The service responds successfully with a status code `201` and a JSON value:
 The `request_id` is a unique identifier assigned by the system to your request.
 
 #### Error Values
-In case of a general validation error, the service responds with a status code `400` and a JSON value as follows:
+In case of a general validation error, the service responds with a status code `40x` or `50x` and corresponding JSON value:
 ```json
 {
   "status": "Failed",
   "error_code": "REQUEST_VALIDATION_FAILED",
 }
 ```
+
+The following error codes may be returned by the system:
+
+| Error Code                     | Description/Reason                                                                              | Status |
+|--------------------------------|-------------------------------------------------------------------------------------------------|:------:|
+| **INTERNAL_ERROR**             | An internal error occured while processing the request                                          | 500    |
+| **BAD_CERTIFICATE**            | The provided TLS certificate contained invalid information                                      | 401    |
+| **BAD_IP**                     | The calling IP address has not been whitelisted                                                 | 401    |
+| **RECIPIENT_VALIDATION_ERROR** | Request contains one or more recipients where validation failed                                 | 400    |
+| **INVALID_JSON_BODY**          | The internal json deserialiser was unable to parse the body as valid json                       | 400    |
+| **INVALID_DATETIME**           | The provided `send_date_time` was not in the specified format                                   | 400    |
+| **BAD_DIGITAL_TEMPLATE(t)**    | The specified digital template was not valid, the error code provides the name of the template  | 400    |
+| **BAD_PHYSICAL_TEMPLATE(t)**   | The specified physical template was not valid, the error code provides the name of the template | 400    |
 
 If there's an error with one or multiple recipients, the error message might include recipient-specific details:
 ```json
