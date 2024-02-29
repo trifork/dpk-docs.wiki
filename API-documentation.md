@@ -17,11 +17,15 @@ The POST request requires a JSON body containing:
   * **recipient_postal_code**: Recipient's postal code
   * **recipient_details**: Key-value pair with recipient specific details to put on the letter [Optional]
 * **template_digital**: The string identifier of the digital template to be used to generate letters
-* **template_physical**: The string identifier of the physical template to be used to generate letters
-* **send_date**: The date and time when the letter should be sent in the format "dd-MM-yyyy HH:mm:ss Z" (e.g. "21-02-2024 11:12:54 +0100"). If not specified, the time of the request is used. [Optional]
+* **template_physical**: The string identifier of the physical template to be used to generate letters [Optional]
+* **send_date_time**: The date and time when the letter should be sent in the format "dd-MM-yyyy HH:mm:ss Z" (e.g. "21-02-2024 11:12:54 +0100"). [Optional]
 * **template_substitution_values**: Key-value pair with any substitution values to be used in the letters. [Optional]
 
 Optional fields can be omitted or left with a blank value.
+
+if `template_physical` is left out the system will not send out physical letters (Strålfors).
+
+If `send_date_time` not specified, the time of the request is used.
 
 ### Example of POST Request
 
