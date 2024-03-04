@@ -82,16 +82,16 @@ In case of a general validation error, the service responds with a status code `
 
 The following request error codes may be returned by the system:
 
-| Error Code                     | Description/Reason                                                                              | Status |
-|--------------------------------|-------------------------------------------------------------------------------------------------|:------:|
-| **INTERNAL_ERROR**             | An internal error occured while processing the request                                          | 500    |
-| **BAD_CERTIFICATE**            | The provided TLS certificate contained invalid information                                      | 401    |
-| **BAD_IP**                     | The calling IP address has not been whitelisted                                                 | 401    |
-| **RECIPIENT_VALIDATION_ERROR** | Request contains one or more recipients where validation failed                                 | 400    |
-| **INVALID_JSON_BODY**          | The internal json deserialiser was unable to parse the body as valid json                       | 400    |
-| **INVALID_DATETIME**           | The provided `send_date_time` was not in the specified format                                   | 400    |
-| **BAD_DIGITAL_TEMPLATE(t)**    | The specified digital template was not valid, the error code provides the name of the template  | 400    |
-| **BAD_PHYSICAL_TEMPLATE(t)**   | The specified physical template was not valid, the error code provides the name of the template | 400    |
+| Error Code                     | Description/Reason                                                                               | Status |
+|--------------------------------|--------------------------------------------------------------------------------------------------|:------:|
+| **INTERNAL_ERROR**             | An internal error occured while processing the request                                           | 500    |
+| **BAD_CERTIFICATE**            | The provided TLS certificate contained invalid information                                       | 401    |
+| **BAD_IP**                     | The calling IP address has not been whitelisted                                                  | 401    |
+| **RECIPIENT_VALIDATION_ERROR** | Request contains one or more recipients where validation failed                                  | 400    |
+| **INVALID_JSON_BODY**          | The internal json deserialiser was unable to parse the body as valid json                        | 400    |
+| **INVALID_DATETIME**           | The provided `send_date_time` was not in the specified format                                    | 400    |
+| **BAD_DIGITAL_TEMPLATE(t)**    | The specified digital template was not valid, this error code provides the name of the template  | 400    |
+| **BAD_PHYSICAL_TEMPLATE(t)**   | The specified physical template was not valid, this error code provides the name of the template | 400    |
 
 If there's an error with one or multiple recipients, the error message might include recipient-specific details:
 ```json
