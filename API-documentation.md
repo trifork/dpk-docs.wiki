@@ -25,7 +25,7 @@ Optional fields can be omitted or left with a blank value.
 
 if `template_physical` is left out the system will not send out physical letters (Strålfors).
 
-If `send_date_time` not specified, the time of the request is used.
+If `send_date_time` is not specified, the time request was received is used (Send as soon as possible).
 
 ### Example of POST Request
 
