@@ -154,7 +154,7 @@ Possible Warning codes:
 | Error Code                                           | Description/Reason                                               |
 |------------------------------------------------------|------------------------------------------------------------------|
 | **WARNING_UNEXPECTED_TEMPLATE_DETAIL(d)**            | The request-scoped template detail was not expected              |
-| **WARNING_UNEXPECTED_RECIPIENT_TEMPLATE_DETAILS(d)** | The recipient-scoped template detail was not expected            |
+| **WARNING_UNEXPECTED_RECIPIENT_TEMPLATE_DETAIL(d)**  | The recipient-scoped template detail was not expected            |
 
 
 ### Authentication
