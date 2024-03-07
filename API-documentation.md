@@ -27,6 +27,8 @@ if `template_physical` is left out the system will not send out physical letters
 
 If `send_date_time` is not specified, the message will be sent at the time the request was received (i.e., as soon as possible).
 
+It is possible to override a `template_substitution_values` value on a recipient level by providing the same key in `recipient_details`. Recipient details will always take precedence over request details.
+
 ### Example of POST Request
 
 ```json
@@ -70,11 +72,11 @@ The service responds successfully with a status code `201` and a JSON value:
 The `request_id` is a unique identifier assigned by the system to your request.
 
 #### Error Values
-In case of a general validation error, the service responds with a status code `40x` or `50x` and corresponding JSON value:
+In case of an error, the service responds with a status code `40x` or `50x` and corresponding JSON value:
 ```json
 {
   "status": "Failed",
-  "error_code": "REQUEST_VALIDATION_FAILED",
+  "error_code": "INVALID_JSON_BODY",
 }
 ```
 
@@ -93,6 +95,7 @@ The following request error codes may be returned by the system:
 | **INVALID_DATETIME**           | The provided `send_date_time` was not in the specified format                                    | 400    |
 | **BAD_DIGITAL_TEMPLATE(t)**    | The specified digital template was not valid, this error code provides the name of the template  | 400    |
 | **BAD_PHYSICAL_TEMPLATE(t)**   | The specified physical template was not valid, this error code provides the name of the template | 400    |
+| **TEMPLATE_DETAIL_MISSING**    | One or more details were not provided for the specified template, see message error for details  | 400    |
 
 If there's an error with one or multiple recipients, the error message might include recipient-specific details:
 ```json
@@ -102,7 +105,7 @@ If there's an error with one or multiple recipients, the error message might inc
   "recipient_errors": [
     {
       "message_id": "83cfcc1f-2cb3-41f0-9888-00bcc49bf8ad",
-      "error_code": "RECIPIENT_ERROR",
+      "error_code": "MALFORMED_RECIPIENT_CPR",
     }
   ]
 }
@@ -125,6 +128,34 @@ The following recipient error codes may be returned by the system:
 | **INVALID_RECIPIENT_CITY**               | The `recipient_city` field was empty                                                         |
 | **INVALID_RECIPIENT_POSTAL_CODE**        | The `recipient_postal_code` field was empty                                                  |
 | **INVALID_RECIPIENT_CVR_NOT_SUPPORTED**  | The `recipient_identifier_source` was set to `CVR` but sending to `CVR` is yet not supported |
+| **MISSING_TEMPLATE_DETAIL(d)**           | Names the template detail that was not provided                                              |
+
+If a template detail is provided, but the specified template does not require it, a warning may be returned in the success message:
+
+```json
+{
+  "status": "Success",
+  "request_id": "3d0cd52d-7fbb-4e33-8e35-418ed6b834dc"
+  "recipient_warnings": [
+    {
+      "message_id": "83cfcc1f-2cb3-41f0-9888-00bcc49bf8ad",
+      "warning_code": "WARNING_BAD_RECIPIENT_TEMPLATE_DETAILS(extra_detail_1)",
+    },
+    {
+      "message_id": "83cfcc1f-2cb3-41f0-9888-00bcc49bf8ad",
+      "warning_code": "WARNING_BAD_RECIPIENT_TEMPLATE_DETAILS(extra_detail_2)",
+    }
+  ]
+}
+```
+
+Possible Warning codes:
+
+| Error Code                                           | Description/Reason                                               |
+|------------------------------------------------------|------------------------------------------------------------------|
+| **WARNING_UNEXPECTED_TEMPLATE_DETAIL(d)**            | The request-scoped template detail was not expected              |
+| **WARNING_UNEXPECTED_RECIPIENT_TEMPLATE_DETAILS(d)** | The recipient-scoped template detail was not expected            |
+
 
 ### Authentication
 To authenticate with the service, two requirements must be met:
