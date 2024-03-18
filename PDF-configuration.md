@@ -121,7 +121,7 @@ Fonts are imported as ttf-files from the ressource folder.
     {
       "key":"linkTilSundhedDk",
       "type":"LINK",
-      "text":"Læs, hvordan du gør, på $linkTilSundhedDk1$",
+      "text":"Læs, hvordan du gør, på $linkTilSundhedDk$",
       "alternativeText":"sundhed.dk",
       "fontSize":11,
       "font":"calibri-regular",
