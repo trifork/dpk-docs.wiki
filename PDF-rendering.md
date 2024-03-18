@@ -1,10 +1,10 @@
 PDF _**templates**_ are stored in the database as Base 64 encoded strings. 
 Each template has an associated _**configuration**_ file and optionally an _**attachment**_ document.
 
-PDF attachments are stored as Base 64 encoded strings, while configurations are stored in a JSON format.
+PDF attachments are stored as Base64 encoded strings, while configurations are stored in a JSON format.
 
 ### PDF configuration
-A JSON configuration file consist of properties stating the date format to be used in the letters as well as a list of text elements to be added to the letters.
+A JSON configuration object consist of properties stating the date format to be used in the letters as well as a list of text elements to be added to the letters.
 ```
 String dateFormat
 PdfElement[] elements
