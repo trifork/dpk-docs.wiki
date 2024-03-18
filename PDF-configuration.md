@@ -1,5 +1,5 @@
-PDF templates are stored in the database as Base 64 encoded strings. 
-Each template has an associated configuration file and optionally an attachment document.
+PDF _**templates **_are stored in the database as Base 64 encoded strings. 
+Each template has an associated _**configuration **_file and optionally an _**attachment **_document.
 
 PDF attachments are stored as Base 64 encoded strings, while configurations are stored in a JSON format.
 
