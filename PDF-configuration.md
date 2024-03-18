@@ -9,7 +9,7 @@ A JSON configuration file consist of properties stating the date format to be us
 String dateFormat
 PdfElement[] elements
 ```
-Each text elements
+Each text element of the a letter has the following properties to define styling, placement and content:
 
 ```
 String key                          // Naming of the text element, e.g. "name", "date", "greeting" 
@@ -24,7 +24,14 @@ String alignment,                   // Text alignment [LEFT, RIGHT, CENTER, JUST
 int lineSpacing,                    // Line spacing                  
 PdfElementBounds position           // Position of element
 ```
+The position of a text element is defined by four coordinates in PdfElementBounds:
+```
+int left, // The x-coordinate of the left edge of the column
+int bottom, // The y-coordinate of the bottom edge of the column
+int right, // The x-coordinate of the right edge of the column
+int top // The y-coordinate of the top edge of the column
+```
+
 
 ### Placeholder values
-Placeholder value are stored in the template table in the database as a comma seperated list
-All placeholder values must match with expected values of the request from NSP and vice versa
+Placeholder values linked with a template are stored in the template table within the database as a comma-separated list. These placeholder values need to align with the expected values of the request from NSP. Additionally, requesters are responsible for ensuring compliance with the configurations associated with the requested templates.
