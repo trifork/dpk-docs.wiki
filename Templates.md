@@ -25,3 +25,4 @@ The naming convention for templates is as follows:
 * Paamindelse_digital_2.pdf
 * Paamindelse_digital_3.pdf
 * Paamindelse_fysisk_1.pdf
+* ...
