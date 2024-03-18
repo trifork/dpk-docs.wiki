@@ -53,28 +53,6 @@ Fonts are imported as ttf-files from the ressource folder.
   "dateFormat":"d. MMMMM yyyy",
   "elements":[
     {
-      "key":"name",
-      "type":"TEXT",
-      "text":"Att.: $firstName$ $lastName$",
-      "alternativeText":null,
-      "fontSize":10,
-      "font":"Corbel",
-      "fontStyle":"NORMAL",
-      "fontColor":{
-        "red":0,
-        "green":0,
-        "blue":0
-      },
-      "lineSpacing":3,
-      "alignment":"LEFT",
-      "position":{
-        "left":71,
-        "bottom":710,
-        "right":541,
-        "top":200
-      }
-    },
-    {
       "key":"address",
       "type":"TEXT",
       "text":"$address$\n$city$ $postalCode$",
@@ -141,7 +119,7 @@ Fonts are imported as ttf-files from the ressource folder.
       }
     },
     {
-      "key":"linkTilSundhedDk1",
+      "key":"linkTilSundhedDk",
       "type":"LINK",
       "text":"Læs, hvordan du gør, på $linkTilSundhedDk1$",
       "alternativeText":"sundhed.dk",
@@ -158,50 +136,6 @@ Fonts are imported as ttf-files from the ressource folder.
       "position":{
         "left":71,
         "bottom":317,
-        "right":538,
-        "top":200
-      }
-    },
-    {
-      "key":"linkTilSundhedDk2",
-      "type":"LINK",
-      "text":"Du kan også læse mere på $linkTilSundhedDk2$",
-      "alternativeText":"sundhed.dk",
-      "fontSize":11,
-      "font":"calibri-regular",
-      "fontStyle":"NORMAL",
-      "fontColor":{
-        "red":0,
-        "green":0,
-        "blue":0
-      },
-      "lineSpacing":3,
-      "alignment":"LEFT",
-      "position":{
-        "left":71,
-        "bottom":234,
-        "right":538,
-        "top":200
-      }
-    },
-    {
-      "key":"ikrafttraedelsesdato",
-      "type":"DATE",
-      "text":"Dit fravalg træder i kraft fra og med den $ikrafttraedelsesdato$",
-      "alternativeText":null,
-      "fontSize":11,
-      "font":"calibri-regular",
-      "fontStyle":"NORMAL",
-      "fontColor":{
-        "red":0,
-        "green":0,
-        "blue":0
-      },
-      "lineSpacing":3,
-      "alignment":"LEFT",
-      "position":{
-        "left":107,
-        "bottom":499,
         "right":538,
         "top":200
       }
