@@ -16,7 +16,7 @@ String key                          // Naming of the text element, e.g. "name", 
 DetailType type,                    // Enum type of text element: Text, date or link
 String text,                        // Text with placeholder values to be printed in the letter, e.g. "Kære $firstName$ $lastName$
 String alternativeText,             // Alternative text for hyper links. Only used for text elements of type "Link"
-String font,                        // Font name which must exist in iText Font Factory. iText have the following fonts preregistered [times-italic, helvetica-bold, courier-boldoblique, helvetica-boldoblique, helvetica, courier-bold, courier-oblique, zapfdingbats, times-roman, symbol, helvetica-oblique, times-bold, courier, times-bolditalic]. [calibri, corbel] are imported during runtime.
+String font,                        // Font name which must exist in iText Font Factory. See section about fonts
 float fontSize,                     // Font size
 FontColor fontColor,                // RGP font color, e.g. "fontColor":{"red":100,"green":200,"blue":0}
 String fontStyle,                   // Font style [NORMAL, BOLD, ITALIC, BOLDITALIC]
@@ -24,14 +24,21 @@ String alignment,                   // Text alignment [LEFT, RIGHT, CENTER, JUST
 int lineSpacing,                    // Line spacing                  
 PdfElementBounds position           // Position of element
 ```
-The position of a text element is defined by four coordinates in PdfElementBounds:
+The position of a text element is defined by four coordinates in PdfElementBounds of a text column:
 ```
-int left,                           // The x-coordinate of the left edge of the column
-int bottom,                         // The y-coordinate of the bottom edge of the column
-int right,                          // The x-coordinate of the right edge of the column
-int top                             // The y-coordinate of the top edge of the column
+int left,              // The x-coordinate of the left edge of the column
+int bottom,            // The y-coordinate of the bottom edge of the column
+int right,             // The x-coordinate of the right edge of the column
+int top                // The y-coordinate of the top edge of the column
 ```
-
+An A4 page has a page height of  _**842**_ and a page width of _**595**_.
 
 ### Placeholder values
 Placeholder values linked with a template are stored in the template table within the database as a comma-separated list. These placeholder values need to align with the expected values of the request from NSP. Additionally, requesters are responsible for ensuring compliance with the configurations associated with the requested templates.
+
+Placeholder values within a text is marked using dollar signs, e.g. "Min adresse er: $address$, $city$ $postalCode$"
+
+### Fonts 
+iText has a limited amount of preregistered fonts. iText have the following fonts preregistered [times-italic, helvetica-bold, courier-boldoblique, helvetica-boldoblique, helvetica, courier-bold, courier-oblique, zapfdingbats, times-roman, symbol, helvetica-oblique, times-bold, courier, times-bolditalic]. [calibri, corbel] are imported during runtime by request from the customer at the moment.
+
+Fonts are imported as ttf-files from the ressource folder.
