@@ -46,3 +46,166 @@ Placeholder values within a text is marked using dollar signs, e.g.
 iText has a limited amount of preregistered fonts. iText have the following fonts preregistered [times-italic, helvetica-bold, courier-boldoblique, helvetica-boldoblique, helvetica, courier-bold, courier-oblique, zapfdingbats, times-roman, symbol, helvetica-oblique, times-bold, courier, times-bolditalic]. [calibri, corbel] are imported during runtime by request from the customer at the moment.
 
 Fonts are imported as ttf-files from the ressource folder.
+
+### Configuration file example
+```
+{
+  "dateFormat":"d. MMMMM yyyy",
+  "elements":[
+    {
+      "key":"name",
+      "type":"TEXT",
+      "text":"Att.: $firstName$ $lastName$",
+      "alternativeText":null,
+      "fontSize":10,
+      "font":"Corbel",
+      "fontStyle":"NORMAL",
+      "fontColor":{
+        "red":0,
+        "green":0,
+        "blue":0
+      },
+      "lineSpacing":3,
+      "alignment":"LEFT",
+      "position":{
+        "left":71,
+        "bottom":710,
+        "right":541,
+        "top":200
+      }
+    },
+    {
+      "key":"address",
+      "type":"TEXT",
+      "text":"$address$\n$city$ $postalCode$",
+      "alternativeText":null,
+      "fontSize":10,
+      "font":"Corbel",
+      "fontStyle":"NORMAL",
+      "fontColor":{
+        "red":0,
+        "green":0,
+        "blue":0
+      },
+      "lineSpacing":3,
+      "alignment":"LEFT",
+      "position":{
+        "left":71,
+        "bottom":695,
+        "right":541,
+        "top":200
+      }
+    },
+    {
+      "key":"greeting",
+      "type":"TEXT",
+      "text":"Kære $firstName$ $lastName$",
+      "alternativeText":null,
+      "fontSize":11,
+      "font":"calibri-regular",
+      "fontStyle":"NORMAL",
+      "fontColor":{
+        "red":0,
+        "green":0,
+        "blue":0
+      },
+      "lineSpacing":3,
+      "alignment":"LEFT",
+      "position":{
+        "left":71,
+        "bottom":568,
+        "right":541,
+        "top":200
+      }
+    },
+    {
+      "key":"date",
+      "type":"DATE",
+      "text":"$date$",
+      "alternativeText":null,
+      "fontSize":10,
+      "font":"Corbel",
+      "fontStyle":"NORMAL",
+      "fontColor":{
+        "red":0,
+        "green":0,
+        "blue":0
+      },
+      "lineSpacing":3,
+      "alignment":"LEFT",
+      "position":{
+        "left":71,
+        "bottom":745,
+        "right":541,
+        "top":200
+      }
+    },
+    {
+      "key":"linkTilSundhedDk1",
+      "type":"LINK",
+      "text":"Læs, hvordan du gør, på $linkTilSundhedDk1$",
+      "alternativeText":"sundhed.dk",
+      "fontSize":11,
+      "font":"calibri-regular",
+      "fontStyle":"NORMAL",
+      "fontColor":{
+        "red":0,
+        "green":0,
+        "blue":0
+      },
+      "lineSpacing":3,
+      "alignment":"LEFT",
+      "position":{
+        "left":71,
+        "bottom":317,
+        "right":538,
+        "top":200
+      }
+    },
+    {
+      "key":"linkTilSundhedDk2",
+      "type":"LINK",
+      "text":"Du kan også læse mere på $linkTilSundhedDk2$",
+      "alternativeText":"sundhed.dk",
+      "fontSize":11,
+      "font":"calibri-regular",
+      "fontStyle":"NORMAL",
+      "fontColor":{
+        "red":0,
+        "green":0,
+        "blue":0
+      },
+      "lineSpacing":3,
+      "alignment":"LEFT",
+      "position":{
+        "left":71,
+        "bottom":234,
+        "right":538,
+        "top":200
+      }
+    },
+    {
+      "key":"ikrafttraedelsesdato",
+      "type":"DATE",
+      "text":"Dit fravalg træder i kraft fra og med den $ikrafttraedelsesdato$",
+      "alternativeText":null,
+      "fontSize":11,
+      "font":"calibri-regular",
+      "fontStyle":"NORMAL",
+      "fontColor":{
+        "red":0,
+        "green":0,
+        "blue":0
+      },
+      "lineSpacing":3,
+      "alignment":"LEFT",
+      "position":{
+        "left":107,
+        "bottom":499,
+        "right":538,
+        "top":200
+      }
+    }
+  ]
+}
+```
