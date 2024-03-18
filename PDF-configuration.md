@@ -26,10 +26,10 @@ PdfElementBounds position           // Position of element
 ```
 The position of a text element is defined by four coordinates in PdfElementBounds:
 ```
-int left, // The x-coordinate of the left edge of the column
-int bottom, // The y-coordinate of the bottom edge of the column
-int right, // The x-coordinate of the right edge of the column
-int top // The y-coordinate of the top edge of the column
+int left,                           // The x-coordinate of the left edge of the column
+int bottom,                         // The y-coordinate of the bottom edge of the column
+int right,                          // The x-coordinate of the right edge of the column
+int top                             // The y-coordinate of the top edge of the column
 ```
 
 
