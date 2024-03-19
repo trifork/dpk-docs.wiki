@@ -31,10 +31,11 @@ int bottom,            // The y-coordinate of the bottom edge of the column
 int right,             // The x-coordinate of the right edge of the column
 int top                // The y-coordinate of the top edge of the column
 ```
-An A4 page has a page height of  _**842**_ and a page width of _**595**_.
+An A4 page has a page height of  **842** and a page width of **595**.
 
 ### Placeholder values
 Placeholder values linked with a template are stored in the template table within the database as a comma-separated list. These placeholder values need to align with the expected values of the request from NSP. Additionally, requesters are responsible for ensuring compliance with the configurations associated with the requested templates.
+
 
 Placeholder values within a text is marked using dollar signs, e.g. 
 
@@ -42,7 +43,10 @@ Placeholder values within a text is marked using dollar signs, e.g.
 "Min adresse er: $RecipientAddress$, $RecipientCity$ $RecipientPostalCode$"
 ```
 
-Placeholders for fixed recipient values _identifier, identifier source, first name, last name, address, city and postal code_ must be written in **PascalCase** and must have **Recipient prefix**, e.g. RecipientFirstName, RecipientLastName, RecipientAddress, RecipientCity and RecipientPostalCode.
+Placeholders for fixed recipient values _identifier, identifier source, first name, last name, address, city and postal code_ must be written in **PascalCase** and must have **Recipient prefix**, e.g. RecipientFirstName, RecipientLastName, RecipientAddress, RecipientCity and RecipientPostalCode. 
+
+
+Placeholder _date_ holds timestamp of pdf rendering/dispatch date.
 
 ### Fonts 
 iText has a limited amount of preregistered fonts. iText have the following fonts preregistered [times-italic, helvetica-bold, courier-boldoblique, helvetica-boldoblique, helvetica, courier-bold, courier-oblique, zapfdingbats, times-roman, symbol, helvetica-oblique, times-bold, courier, times-bolditalic]. [calibri, corbel] are imported during runtime by request from the customer at the moment.
