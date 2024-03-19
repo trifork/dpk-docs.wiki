@@ -39,8 +39,10 @@ Placeholder values linked with a template are stored in the template table withi
 Placeholder values within a text is marked using dollar signs, e.g. 
 
 ```
-"Min adresse er: $address$, $city$ $postalCode$"
+"Min adresse er: $RecipientAddress$, $RecipientCity$ $RecipientPostalCode$"
 ```
+
+Placeholders for fixed recipient values _identifier, identifier source, first name, last name, address, city and postal code_ must be written in **PascalCase** and must have **Recipient prefix**, e.g. RecipientFirstName, RecipientLastName, RecipientAddress, RecipientCity and RecipientPostalCode.
 
 ### Fonts 
 iText has a limited amount of preregistered fonts. iText have the following fonts preregistered [times-italic, helvetica-bold, courier-boldoblique, helvetica-boldoblique, helvetica, courier-bold, courier-oblique, zapfdingbats, times-roman, symbol, helvetica-oblique, times-bold, courier, times-bolditalic]. [calibri, corbel] are imported during runtime by request from the customer at the moment.
