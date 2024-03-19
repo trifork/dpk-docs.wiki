@@ -55,7 +55,7 @@ Fonts are imported as ttf-files from the ressource folder.
     {
       "key":"address",
       "type":"TEXT",
-      "text":"$address$\n$city$ $postalCode$",
+      "text":"$RecipientAddress$\n$RecipientCity$ $RecipientPostalCode$",
       "alternativeText":null,
       "fontSize":10,
       "font":"Corbel",
@@ -77,7 +77,7 @@ Fonts are imported as ttf-files from the ressource folder.
     {
       "key":"greeting",
       "type":"TEXT",
-      "text":"Kære $firstName$ $lastName$",
+      "text":"Kære $RecipientFirstName$ $RecipientLastName$",
       "alternativeText":null,
       "fontSize":11,
       "font":"calibri-regular",
