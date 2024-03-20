@@ -34,16 +34,16 @@ int top                // The y-coordinate of the top edge of the column
 An A4 page has a page height of  **842** and a page width of **595**.
 
 ### Placeholder values
-Placeholder values linked with a template are stored in the template table within the database as a comma-separated list. These placeholder values need to align with the expected values of the request from NSP. Additionally, requesters are responsible for ensuring compliance with the configurations associated with the requested templates.
+Placeholder values linked to a template are stored in the template table within the database as a comma-separated list. These placeholder values need to align with the expected values of the request from NSP. Additionally, requesters are responsible for ensuring compliance with the configurations associated with the requested templates.
 
 
-Placeholder values within a text is marked using dollar signs, e.g. 
+Placeholder values within a text is indicated using dollar signs, e.g. 
 
 ```
 "Min adresse er: $RecipientAddress$, $RecipientCity$ $RecipientPostalCode$"
 ```
 
-Placeholders for fixed recipient values _identifier, identifier source, first name, last name, address, city and postal code_ must be written in **PascalCase** and must have **Recipient prefix**, e.g. RecipientFirstName, RecipientLastName, RecipientAddress, RecipientCity and RecipientPostalCode. 
+Placeholders for fixed recipient values _identifier, identifier source, first name, last name, address, city and postal code_ must be written in **PascalCase** and must have **Recipient prefix**, e.g. RecipientIdentifier, RecipientIdentifierSource, RecipientFirstName, RecipientLastName, RecipientAddress, RecipientCity and RecipientPostalCode. 
 
 
 Placeholder _date_ holds timestamp of pdf rendering/dispatch date.
