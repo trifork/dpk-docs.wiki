@@ -1,7 +1,7 @@
 ### SendPDF POST endpoint
 Send a POST request to:
 
-- Test: https://TBD.TEST.TBD/api/v1/sendPDF
+- Test: [https://TBD.TEST.TBD/api/v1/sendPDF](https://dpk.test.tcs.trifork.cloud/api/v1/sendPDF)
 - Prod: https://TBD.PROD.TBD/api/v1/sendPDF
 
 The POST request requires a JSON body containing:
