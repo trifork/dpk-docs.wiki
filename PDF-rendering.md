@@ -13,8 +13,6 @@ The three files must be placed in the flux-repository in /dpk-flux/tree/main/dep
 PDF-file where letter/recipient specific text have been removed.
 
 ### Layout file
-JSON-file strucutred according to the PdfConfig object in dpk-pdf-service\service\src\main\java\com\trifork\digitalpostkomponent\pdf\model\PdfConfig.java. The JSON file contains all text elements to be printed in the PDF-file. The placeholder values denoted $<placeholder key>$ must comply with the template configuration file.
-
 The JSON file is structured in accordance with the PdfConfig object found in dpk-pdf-service\service\src\main\java\com\trifork\digitalpostkomponent\pdf\model\PdfConfig.java. It contains a list of all text elements to be printed in the PDF file. The placeholder values indicated by $<placeholder key>$ must adhere to the list of placeholder values in the template configuration file.
 
 
