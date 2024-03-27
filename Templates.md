@@ -29,7 +29,7 @@ Currently, two additional fonts have been added to support the fonts utilized in
 * calibri
 * corbel
 
-These font are imported runtime. Utilizing fonts not listed above will require additional configuration effort for templates compared to using fonts that are already registered. This will be reflected in the amount of hours spent configuring new templates.
+Utilizing fonts not listed above will require additional configuration effort for templates compared to using fonts that are already registered. This will be reflected in the amount of hours spent configuring new templates.
 
 
 
