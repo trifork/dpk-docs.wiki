@@ -1,7 +1,49 @@
+## Templates
+Three files are associated with a PDF template:
+* <template_identifier>.pdf
+* <template_identifier>_layout.json
+* <template_identifier>_config.text
+
+
+### PDF file
+
+### Layout file
+
+### Configuration file
+
+
+
+
+[dpk-flux](https://github.com/trifork/dpk-flux/tree/main)/[deploy](https://github.com/trifork/dpk-flux/tree/main/deploy)/[test](https://github.com/trifork/dpk-flux/tree/main/deploy/test)/[pdf-service](https://github.com/trifork/dpk-flux/tree/main/deploy/test/pdf-service)
+/templates/
+
+
 PDF _**templates**_ are stored in the database as Base 64 encoded strings. 
 Each template has an associated _**configuration**_ file and optionally an _**attachment**_ document.
 
 PDF attachments are stored as Base64 encoded strings, while configurations are stored in a JSON format.
+
+
+## 
+For each uploaded template, a suffix is appended to the template name to indicate its version.
+
+The naming convention for templates is as follows:
+
+```
+<template_identifier>_<template_version>.pdf
+```
+
+### Examples of uploaded PDF templates
+* Bekraeftelse_digital_1.pdf
+* Bekraeftelse_digital_2.pdf
+* Bekraeftelse_fysisk_1.pdf
+* Bekraeftelse_fysisk_2.pdf
+* Paamindelse_digital_1.pdf
+* Paamindelse_digital_2.pdf
+* Paamindelse_digital_3.pdf
+* Paamindelse_fysisk_1.pdf
+* ...
+
 
 ### PDF configuration
 A JSON configuration object consist of properties stating the date format to be used in the letters as well as a list of text elements to be added to the letters.
