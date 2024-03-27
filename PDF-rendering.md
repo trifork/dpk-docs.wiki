@@ -4,24 +4,43 @@ Three files are associated with a PDF template:
 * <template_identifier>_layout.json
 * <template_identifier>_config.text
 
-
-### PDF file
-
-### Layout file
-
-### Configuration file
-
-
-
-
-[dpk-flux](https://github.com/trifork/dpk-flux/tree/main)/[deploy](https://github.com/trifork/dpk-flux/tree/main/deploy)/[test](https://github.com/trifork/dpk-flux/tree/main/deploy/test)/[pdf-service](https://github.com/trifork/dpk-flux/tree/main/deploy/test/pdf-service)
+The three files must be placed in the flux-repository in /dpk-flux/tree/main/deploy/test/pdf-service/templates
 /templates/
 
+![image](https://github.com/trifork/dpk-docs/assets/142223698/a603cdf7-003c-4cc8-9304-53a006d510ee)
 
-PDF _**templates**_ are stored in the database as Base 64 encoded strings. 
-Each template has an associated _**configuration**_ file and optionally an _**attachment**_ document.
+### PDF file
+PDF-file where letter/recipient specific text have been removed.
 
+### Layout file
+JSON-file strucutred according to the PdfConfig object in dpk-pdf-service\service\src\main\java\com\trifork\digitalpostkomponent\pdf\model\PdfConfig.java. The JSON file contains all text elements to be printed in the PDF-file. The placeholder values denoted $<placeholder key>$ must comply with the template configuration file.
+
+The JSON file is structured in accordance with the PdfConfig object found in dpk-pdf-service\service\src\main\java\com\trifork\digitalpostkomponent\pdf\model\PdfConfig.java. It contains a list of all text elements to be printed in the PDF file. The placeholder values indicated by $<placeholder key>$ must adhere to the list of placeholder values in the template configuration file.
+
+
+
+### Configuration file
+A txt-file of four lines of text:
+* Line 1: Template identifier
+* Line 2: Letter subject (Digital post)
+* Line 3: Letter type (Strålfors)
+* Line 4: List of placeholder values of the template 
+
+![image](https://github.com/trifork/dpk-docs/assets/142223698/3dc24813-5b83-485b-9222-e9f0aad3dcae)
+
+## Templates in database
+PDF templates are stored in the database as Base 64 encoded strings.
+
+The template table contains all data associated with a template:
+* identifier:
+* 
+* 
+* 
+* 
+* 
+* 
 PDF attachments are stored as Base64 encoded strings, while configurations are stored in a JSON format.
+
 
 
 ## 
