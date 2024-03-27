@@ -13,9 +13,8 @@ The three files must be placed in the flux-repository in /dpk-flux/tree/main/dep
 PDF-file where letter/recipient specific text have been removed.
 
 ### Layout file
-The JSON file is structured in accordance with the PdfConfig object found in dpk-pdf-service\service\src\main\java\com\trifork\digitalpostkomponent\pdf\model\PdfConfig.java. It contains a list of all text elements to be printed in the PDF file. The placeholder values indicated by $<placeholder key>$ must adhere to the list of placeholder values in the template configuration file.
-
-
+The JSON file is structured in accordance with the PdfConfig object found in dpk-pdf-service\service\src\main\java\com\trifork\digitalpostkomponent\pdf\model\PdfConfig.java. It contains a list of all text elements to be printed in the PDF file. The placeholder values indicated by "$placeholder key$" must adhere to the list of placeholder values in the template configuration file.
+![image](https://github.com/trifork/dpk-docs/assets/142223698/0bf0e14c-433a-4b96-9ae9-d8fa31ded40c)
 
 ### Configuration file
 A txt-file of four lines of text:
@@ -30,39 +29,19 @@ A txt-file of four lines of text:
 PDF templates are stored in the database as Base 64 encoded strings.
 
 The template table contains all data associated with a template:
-* identifier:
-* 
-* 
-* 
-* 
-* 
-* 
-PDF attachments are stored as Base64 encoded strings, while configurations are stored in a JSON format.
+* identifier: String template identifier (for now; BekraeftelseRegistrering_digital, BekraeftelseRegistrering_fysisk, BekraeftelseFortrydelse_digital,
+BekraeftelseFortrydelse_fysisk (Bekræftelse af registering af fortrydelse af fravalg til Strålfors)
+Paamindelse_digital and Paamindelse_fysisk)
+* version: Version assigned to template when template identifier already exists in database
+* subject: Subject of digital post letter
+* lettertype: Integer representing Strålfors letter type 
+* createdat: Timestamp of when template has been added to database
+* parameters: List of placeholder keys to be replaced with recipient/letter specific values from request
+* pdftemplate: Base 64 encoded string representing pdf template
+* attachment: Id of PDF attachment stored as Base64 encoded strings in attachments table
+* layoutconfig: JSON object with configuration of text elements to be printed on table
 
-
-
-## 
-For each uploaded template, a suffix is appended to the template name to indicate its version.
-
-The naming convention for templates is as follows:
-
-```
-<template_identifier>_<template_version>.pdf
-```
-
-### Examples of uploaded PDF templates
-* Bekraeftelse_digital_1.pdf
-* Bekraeftelse_digital_2.pdf
-* Bekraeftelse_fysisk_1.pdf
-* Bekraeftelse_fysisk_2.pdf
-* Paamindelse_digital_1.pdf
-* Paamindelse_digital_2.pdf
-* Paamindelse_digital_3.pdf
-* Paamindelse_fysisk_1.pdf
-* ...
-
-
-### PDF configuration
+## PDF configuration
 A JSON configuration object consist of properties stating the date format to be used in the letters as well as a list of text elements to be added to the letters.
 ```
 String dateFormat
@@ -100,6 +79,7 @@ Placeholder values within a text is indicated using dollar signs, e.g.
 
 ```
 "Min adresse er: $RecipientAddress$, $RecipientCity$ $RecipientPostalCode$"
+"Min adresse er: Vibevej 46, 8000 Aarhus C"
 ```
 
 Placeholders for fixed recipient values _identifier, identifier source, first name, last name, address, city and postal code_ must be written in **PascalCase** and must have **Recipient prefix**, e.g. RecipientIdentifier, RecipientIdentifierSource, RecipientFirstName, RecipientLastName, RecipientAddress, RecipientCity and RecipientPostalCode. 
@@ -108,11 +88,21 @@ Placeholders for fixed recipient values _identifier, identifier source, first na
 Placeholder _date_ holds timestamp of pdf rendering/dispatch date.
 
 ### Fonts 
-iText has a limited amount of preregistered fonts. iText have the following fonts preregistered [times-italic, helvetica-bold, courier-boldoblique, helvetica-boldoblique, helvetica, courier-bold, courier-oblique, zapfdingbats, times-roman, symbol, helvetica-oblique, times-bold, courier, times-bolditalic]. [calibri, corbel] are imported during runtime by request from the customer at the moment.
+The iText library, which is employed for rendering PDF files, comes with a predefined set of fonts. The following fonts are included with iText:
+* times-roman, times-italic, times-bold, times-bolditalic
+* helvetica, helvetica-bold, helvetica-boldoblique, helvetica-oblique
+* courier, courier-boldoblique, courier-bold, courier-oblique
+* zapfdingbats
+* symbol 
 
-Fonts are imported as ttf-files from the ressource folder.
+Currently, two additional fonts have been added to support the fonts utilized in the provided templates:
+* calibri
+* corbel
 
-### Configuration file example
+These font are imported runtime. Utilizing fonts not listed above will require additional configuration effort for templates compared to using fonts that are already registered. This will be reflected in the amount of hours spent configuring new templates.
+
+
+### Layout file example
 ```
 {
   "dateFormat":"d. MMMMM yyyy",
