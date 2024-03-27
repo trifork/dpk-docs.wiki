@@ -4,8 +4,7 @@ Three files are associated with a PDF template:
 * <template_identifier>_layout.json
 * <template_identifier>_config.text
 
-The three files must be placed in the flux-repository in /dpk-flux/tree/main/deploy/test/pdf-service/templates
-/templates/
+The three files must be placed in the template folder in flux-repository:
 
 ![image](https://github.com/trifork/dpk-docs/assets/142223698/a603cdf7-003c-4cc8-9304-53a006d510ee)
 
