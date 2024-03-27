@@ -17,6 +17,18 @@ You can upload PDF files to SConnect Brevtester (https://brevtest.sconnect.dk/) 
 
 ![image](https://github.com/trifork/dpk-docs/assets/142223698/ccb99a6e-1d70-48c5-8eed-6d65e65a5dc5)
  
+### Fonts
+The iText library, which is employed for rendering PDF files, comes with a predefined set of fonts. The following fonts are included with iText:
+* times-roman, times-italic, times-bold, times-bolditalic
+* helvetica, helvetica-bold, helvetica-boldoblique, helvetica-oblique
+* courier, courier-boldoblique, courier-bold, courier-oblique
+* zapfdingbats
+* symbol 
+
+As for now to additional fonts have been added to accomodate the fonts used in the provided templates:
+* calibri
+* corbel
+
 
 
 
