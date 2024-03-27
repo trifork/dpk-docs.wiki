@@ -12,7 +12,7 @@ A PDF template is uniquely identified by a string identifier, which is used in H
 * Paamindelse_digital (Påmindelse om registreret fravalg til Digital Post)
 * Paamindelse_fysisk (Påmindelse om registreret fravalg til Strålfors)
 
-### Limitations
+### Strålfors letter limitations
 You can upload PDF files to SConnect Brevtester (https://brevtest.sconnect.dk/) to verify the template layout. It's important to keep the upper-left section of a Strålfors letter free of any text, as this text won't appear in the printed letter. See figure below. In this instance, the date will be omitted from the printed letter by Strålfors.
 
 ![image](https://github.com/trifork/dpk-docs/assets/142223698/ccb99a6e-1d70-48c5-8eed-6d65e65a5dc5)
