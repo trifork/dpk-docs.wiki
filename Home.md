@@ -6,5 +6,5 @@ Here you can find relevant documentation for integrating with the component:
 - [Template-Documentation](../Templates): How to register a new template with the system
 
 Contact Persons:
-- Jakob Østergaard Rasmussen <jora@trifork.com>
-- Dikte Straadt <dist@trifork.com>
+- <jora@trifork.com>: Jakob Østergaard Rasmussen
+- <dist@trifork.com>: Dikte Straadt
