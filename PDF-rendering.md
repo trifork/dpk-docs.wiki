@@ -1,8 +1,8 @@
 ## Templates
 Three files are associated with a PDF template:
-* <template_identifier>.pdf
-* <template_identifier>_layout.json
-* <template_identifier>_config.text
+* `<template_identifier>.pdf`
+* `<template_identifier>_layout.json`
+* `<template_identifier>_config.text`
 
 The three files must be placed in the templates folder in flux-repository:
 
@@ -12,7 +12,7 @@ The three files must be placed in the templates folder in flux-repository:
 PDF-file where letter/recipient specific text have been removed.
 
 ### Layout file
-The JSON file is structured in accordance with the PdfConfig object found in dpk-pdf-service\service\src\main\java\com\trifork\digitalpostkomponent\pdf\model\PdfConfig.java. It contains a list of all text elements to be printed in the PDF file. The placeholder values indicated by "$placeholder key$" must adhere to the list of placeholder values in the template configuration file.
+The JSON file is structured in accordance with the PdfConfig object found in dpk-pdf-service\service\src\main\java\com\trifork\digitalpostkomponent\pdf\model\PdfConfig.java. It contains a list of all text elements to be printed in the PDF file. The placeholder values indicated by  `$placeholder key$` must adhere to the list of placeholder values in the template configuration file.
 ![image](https://github.com/trifork/dpk-docs/assets/142223698/0bf0e14c-433a-4b96-9ae9-d8fa31ded40c)
 
 ### Configuration file
@@ -28,17 +28,17 @@ A txt-file of four lines of text:
 PDF templates are stored in the database as Base 64 encoded strings.
 
 The template table contains all data associated with a template:
-* identifier: String template identifier (for now; BekraeftelseRegistrering_digital, BekraeftelseRegistrering_fysisk, BekraeftelseFortrydelse_digital,
+* `identifier`: String template identifier (for now; BekraeftelseRegistrering_digital, BekraeftelseRegistrering_fysisk, BekraeftelseFortrydelse_digital,
 BekraeftelseFortrydelse_fysisk (Bekræftelse af registering af fortrydelse af fravalg til Strålfors)
 Paamindelse_digital and Paamindelse_fysisk)
-* version: Version assigned to template when template identifier already exists in database
-* subject: Subject of digital post letter
-* lettertype: Integer representing Strålfors letter type 
-* createdat: Timestamp of when template has been added to database
-* parameters: List of placeholder keys to be replaced with recipient/letter specific values from request
-* pdftemplate: Base 64 encoded string representing pdf template
-* attachment: Id of PDF attachment stored as Base64 encoded strings in attachments table
-* layoutconfig: JSON object with configuration of text elements to be printed on table
+* `version`: Version assigned to template when template identifier already exists in database
+* `subject`: Subject of digital post letter
+* `lettertype`: Integer representing Strålfors letter type 
+* `createdat`: Timestamp of when template has been added to database
+* `parameters`: List of placeholder keys to be replaced with recipient/letter specific values from request
+* `pdftemplate`: Base 64 encoded string representing pdf template
+* `attachment`: Id of PDF attachment stored as Base64 encoded strings in attachments table
+* `layoutconfig`: JSON object with configuration of text elements to be printed on table
 
 ## PDF configuration
 A JSON configuration object consist of properties stating the date format to be used in the letters as well as a list of text elements to be added to the letters.
@@ -50,7 +50,7 @@ Each text element of the a letter has the following properties to define styling
 
 ```
 String key                          // Naming of the text element, e.g. "name", "date", "greeting" 
-DetailType type,                    // Enum type of text element: Text, date or link
+DetailType type,                    // Enum type of text element: `TEXT`, `DATE` or `LINK`
 String text,                        // Text with placeholder values to be printed in the letter, e.g. "Kære $firstName$ $lastName$
 String alternativeText,             // Alternative text for hyper links. Only used for text elements of type "Link"
 String font,                        // Font name which must exist in iText Font Factory. See section about fonts
@@ -81,10 +81,10 @@ Placeholder values within a text is indicated using dollar signs, e.g.
 "Min adresse er: Vibevej 46, 8000 Aarhus C"
 ```
 
-Placeholders for fixed recipient values _identifier, identifier source, first name, last name, address, city and postal code_ must be written in **PascalCase** and must have **Recipient prefix**, e.g. RecipientIdentifier, RecipientIdentifierSource, RecipientFirstName, RecipientLastName, RecipientAddress, RecipientCity and RecipientPostalCode. 
+Placeholders for fixed recipient values _identifier, identifier source, first name, last name, address, city and postal code_ must be written in **PascalCase** and must have **Recipient prefix**, e.g. `RecipientIdentifier`, `RecipientIdentifierSource`, `RecipientFirstName`, `RecipientLastName`, `RecipientAddress`, `RecipientCity` and `RecipientPostalCode`. 
 
 
-Placeholder _date_ holds timestamp of pdf rendering/dispatch date.
+Placeholder `date` holds timestamp of pdf rendering/dispatch date.
 
 ### Fonts 
 The iText library, which is employed for rendering PDF files, comes with a predefined set of fonts. The following fonts are included with iText:
