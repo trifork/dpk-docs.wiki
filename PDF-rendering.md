@@ -44,7 +44,7 @@ A JSON configuration object consist of properties stating the date format to be 
 String dateFormat
 PdfElement[] elements
 ```
-Each text element of the a letter has the following properties to define styling, placement and content:
+Each text element (`PdfElement`) of the a letter has the following properties to define styling, placement and content:
 
 ```
 String key                          // Naming of the text element, e.g. "name", "date", "greeting" 
