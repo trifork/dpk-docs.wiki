@@ -28,9 +28,7 @@ A txt-file of four lines of text:
 PDF templates are stored in the database as Base 64 encoded strings.
 
 The template table contains all data associated with a template:
-* `identifier`: String template identifier (for now; BekraeftelseRegistrering_digital, BekraeftelseRegistrering_fysisk, BekraeftelseFortrydelse_digital,
-BekraeftelseFortrydelse_fysisk (Bekræftelse af registering af fortrydelse af fravalg til Strålfors)
-Paamindelse_digital and Paamindelse_fysisk)
+* `identifier`: String template identifier (for now; `BekraeftelseRegistrering_digital`, `BekraeftelseRegistrering_fysisk`, `BekraeftelseFortrydelse_digital`, `BekraeftelseFortrydelse_fysisk`, `Paamindelse_digital` and `Paamindelse_fysisk`)
 * `version`: Version assigned to template when template identifier already exists in database
 * `subject`: Subject of digital post letter
 * `lettertype`: Integer representing Strålfors letter type 
