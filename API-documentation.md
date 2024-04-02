@@ -29,6 +29,8 @@ If `send_date_time` is not specified, the message will be sent at the time the r
 
 It is possible to override a `template_substitution_values` value on a recipient level by providing the same key in `recipient_details`. Recipient details will always take precedence over request details.
 
+Dates provided in `recipient_details` must have format "YYYY-MM-DD".
+
 ### Example of POST Request
 
 ```json
