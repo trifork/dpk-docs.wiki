@@ -2,7 +2,7 @@
 Send a POST request to:
 
 - Test: [https://dpk.test.tcs.trifork.cloud/api/v1/sendPDF](https://dpk.test.tcs.trifork.cloud/api/v1/sendPDF)
-- Prod: https://TBD.PROD.TBD/api/v1/sendPDF
+- Prod: [https://dpk.prod.trifork.cloud/api/v1/sendPDF](https://dpk.prod.trifork.cloud/api/v1/sendPDF)
 
 The POST request requires a JSON body containing:
 
@@ -162,7 +162,7 @@ Possible Warning codes:
 ### Authentication
 To authenticate with the service, two requirements must be met:
 
-1. **OCES3 System Certificate**: This certificate is necessary for the TLS handshake (mutual TLS). Additionally, it identifies the calling organization and ensures proper sender specification to Digital Post/Strålfors.
+1. **System Certificate**: This certificate is necessary for the TLS handshake (mutual TLS).
 
 2. **Whitelisted IP Address**: The calling IP address must be whitelisted by the server.
 
