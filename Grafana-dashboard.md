@@ -1,4 +1,3 @@
-### Grafana dashboard
 The quantity of graphs and data on the Grafana dashboard could be reduced. Nonetheless, at present, it provides a lot of useful information for conducting system tests.
 
 * `Error logs`: All errors occurred for any service in the system
