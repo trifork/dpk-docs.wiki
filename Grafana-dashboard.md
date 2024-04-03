@@ -10,4 +10,5 @@ The quantity of graphs and data on the Grafana dashboard could be reduced. Nonet
 * `Enrollment service`: Log for enrollment service and when an enrollment list were last fetched.
 * `Memory`: Memory usage of all services compared to the memory limit
 * `Others`: Number of pods and number of dead pods + CPU usage
- 
+
+JSON model for the Grafana dashboard can be found in the flux repository `(\dpk-flux\grafana)`. 
