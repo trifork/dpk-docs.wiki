@@ -60,6 +60,10 @@ Dates provided in `recipient_details` must have format "YYYY-MM-DD".
 }
 ```
 
+For every POST request, a unique `request_id` (UUID) is created. This `request_id` is associated with the `message_ids` contained within the request.
+
+The `request_id` serves to link a group of messages identified by `message_ids` to a specific request. This facilitates the traceability of messages throughout the system and which requests they are related to.
+
 ### Response Values
 
 The service responds successfully with a status code `201` and a JSON value:
@@ -71,7 +75,9 @@ The service responds successfully with a status code `201` and a JSON value:
 }
 ```
 
-The `request_id` is a unique identifier assigned by the system to your request.
+As stated above, the `request_id` is a unique identifier assigned by the system to a specific request. The generated `request_id` of a request is returned to the requester.
+
+Refer to a `request_id` for investigations on a specific batch of messages or refer to a `messages_id` for investigations on a single message. 
 
 #### Error Values
 In case of an error, the service responds with a status code `40x` or `50x` and corresponding JSON value:
