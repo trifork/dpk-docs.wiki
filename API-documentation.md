@@ -77,7 +77,7 @@ The service responds successfully with a status code `201` and a JSON value:
 
 As stated above, the `request_id` is a unique identifier assigned by the system to a specific request. The generated `request_id` of a request is returned to the requester.
 
-Refer to a `request_id` for investigations on a specific batch of messages or refer to a `messages_id` for investigations on a single message. 
+Refer to a `request_id` for investigations on a batch of messages or refer to a `messages_id` for investigations on a single message. 
 
 #### Error Values
 In case of an error, the service responds with a status code `40x` or `50x` and corresponding JSON value:
