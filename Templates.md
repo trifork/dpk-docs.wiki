@@ -12,30 +12,30 @@ Currently, there are six valid templates:
 
    Has the following valid substitution values:
    * `linkTilSundhedDk1`: Hyperlink to reverse the decision.
-   * `linkTilSundhedDk2`: Hyperlink to a page with addition information.
+   * `linkTilSundhedDk2`: Hyperlink to a page with additional information.
    * `ikrafttraedelsesdato`: The date from which the decision will become legally binding and operative.
 * `BekraeftelseRegistrering_fysisk` (Bekræftelse af registrering af fravalg for breve til Strålfors).
 
    Has the following valid substitution values:
    * `linkTilSundhedDk1`: Hyperlink to reverse the decision.
-   * `linkTilSundhedDk2`: Hyperlink to a page with addition information.
+   * `linkTilSundhedDk2`: Hyperlink to a page with additional information.
    * `ikrafttraedelsesdato`: The date from which the decision will become legally binding and operative.
 * `BekraeftelseFortrydelse_digital` (Bekræftelse af registering af fortrydelse af fravalg til Digital Post)
 
    Has the following valid substitution values:
-   * `linkTilSundhedDk`: Hyperlink to a page with addition information.
+   * `linkTilSundhedDk`: Hyperlink to a page with additional information.
 * `BekraeftelseFortrydelse_fysisk` (Bekræftelse af registering af fortrydelse af fravalg til Strålfors)
 
    Has the following valid substitution values:
-   * `linkTilSundhedDk`: Hyperlink to a page with addition information.
+   * `linkTilSundhedDk`: Hyperlink to a page with additional information.
 * `Paamindelse_digital` (Påmindelse om registreret fravalg til Digital Post)
 
    Has the following valid substitution values:
-   * `linkTilSundhedDk`: Hyperlink to a page with addition information.
+   * `linkTilSundhedDk`: Hyperlink to a page with additional information.
 * `Paamindelse_fysisk` (Påmindelse om registreret fravalg til Strålfors)
 
    Has the following valid substitution values:
-   * `linkTilSundhedDk`: Hyperlink to a page with addition information.
+   * `linkTilSundhedDk`: Hyperlink to a page with additional information.
 
 The templates `BekraeftelseRegistrering_digital`, `BekraeftelseRegistrering_fysisk`, `BekraeftelseFortrydelse_digital`, `BekraeftelseFortrydelse_fysisk`, `Paamindelse_digital` og `Paamindelse_fysisk` all accept an additional `date` substitution value which will override the date specified in the top-left side of the letter. If no `date` is provided, the PDF service will use the current date at the time of PDF generation.
 
