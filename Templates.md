@@ -1,5 +1,5 @@
 ### New templates
-Templates must be sent to Dikte Straadt (dist@trifork.com) or Jakob Østergaard Rasmussen (jora@trifork.com).
+Templates should be sent to Jakob Østergaard Rasmussen (jora@trifork.com).
 Templates should be provided in `DOCX`, `ODT` or similar formats, if they include textual examples such as names, addresses, links, and text intended for replacement with recipient-specific information. Alternatively, templates can be in `PDF` format, if they do not include text that requires later replacement with recipient-specific data. Edible formats like DOCX and ODT are preferred.
 
 ### Template identifiers
