@@ -4,6 +4,8 @@ Send a POST request to:
 - Test: [https://dpk.test.tcs.trifork.cloud/api/v1/sendPDF](https://dpk.test.tcs.trifork.cloud/api/v1/sendPDF)
 - Prod: [https://dpk.prod.trifork.cloud/api/v1/sendPDF](https://dpk.prod.trifork.cloud/api/v1/sendPDF)
 
+The endpoint expects `Content-Type` to be `application/json` and will respond with HTTP code 415 if not set.
+
 The POST request requires a JSON body containing:
 
 * **recipient_list**: An array of recipients containing details of each recipient, including:
@@ -66,7 +68,9 @@ The `request_id` serves to link a group of messages identified by `message_ids` 
 
 ### Response Values
 
-The service responds successfully with a status code `201` and a JSON value:
+If the request was successfully made, the service will respond with status code `201`.
+
+The return value will be of `Content-Type: application/json` and will for example look like: 
 
 ```json
 {
