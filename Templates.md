@@ -31,6 +31,8 @@ Currently, there are six valid templates:
    Has the following valid substitution values:
    * `linkTilSundhedDk`: Hyperlink to a page with additional information.
 
+---
+
 The following templates also accept an optional `date` parameter
 - `BekraeftelseRegistreringFravalg` 
 - `BekraeftelseFortrydelseFravalg`
