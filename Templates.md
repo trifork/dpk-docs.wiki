@@ -17,21 +17,26 @@ Currently, there are six valid templates:
    * `linkTilSundhedDk2`: Hyperlink to a page with additional information.
    * `ikrafttraedelsesdato`: The date from which the decision will become legally binding and operative.
 
-* `BekraeftelseFortrydelse` (Bekræftelse af registering af fortrydelse af fravalg)
+* `BekraeftelseFortrydelseFravalg` (Bekræftelse af registering af fortrydelse af fravalg)
 
    Can be used in `template_digital` and `template_physical`. **Not currently available in Test/Prod**.
 
    Has the following valid substitution values:
    * `linkTilSundhedDk`: Hyperlink to a page with additional information.
 
-* `Paamindelse` (Påmindelse om registreret fravalg)
+* `PaamindelseRegistreringFravalg` (Påmindelse om registreret fravalg)
 
    Can be used in `template_digital` and `template_physical`. **Not currently available in Test/Prod**.
 
    Has the following valid substitution values:
    * `linkTilSundhedDk`: Hyperlink to a page with additional information.
 
-The templates `BekraeftelseRegistrering_digital`, `BekraeftelseRegistrering_fysisk`, `BekraeftelseFortrydelse_digital`, `BekraeftelseFortrydelse_fysisk`, `Paamindelse_digital` og `Paamindelse_fysisk` all accept an optional `date` substitution value which will override the date specified in the top-left side of the letter. If no `date` is provided, the PDF service will use the current date at the time of PDF generation.
+The following templates also accept an optional `date` parameter
+- `BekraeftelseRegistreringFravalg` 
+- `BekraeftelseFortrydelseFravalg`
+- `PaamindelseRegistreringFravalg`
+
+This will override the date specified in the top-left side of the letter. If no `date` is provided, the PDF service will use the current date at the time of PDF generation.
 
 ### Strålfors letter limitations
 You can upload PDF files to SConnect Brevtester (https://brevtest.sconnect.dk/) to verify the template layout. It's important to keep the upper-left section of a Strålfors letter free of any text, as this text won't appear in the printed letter. See figure below. In this instance, the date will be omitted from the printed letter by Strålfors.
