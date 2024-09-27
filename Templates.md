@@ -8,7 +8,7 @@ A PDF template is uniquely identified by a string identifier, which is used in H
 #### Existing Templates
 Currently, there are six valid templates:
 
-* `BekraeftelseRegistrering` (Bekræftelse af registrering af fravalg):
+* `BekraeftelseRegistreringFravalg` (Bekræftelse af registrering af fravalg):
 
    Can be used in `template_digital` and `template_physical`. **Not currently available in Prod**.
 
