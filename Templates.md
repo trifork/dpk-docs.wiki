@@ -6,39 +6,18 @@ Templates should be provided in `DOCX`, `ODT` or similar formats, if they includ
 A PDF template is uniquely identified by a string identifier, which is used in HTTP POST requests to specify the exact templates for physical and digital letters, denoted by the keys `template_digital` and `template_physical`.
 
 #### Existing Templates
-Currently, there are six valid templates:
+| Identifier                                                                  | Available   | Mandatory Substitution Values                                                                         | Optional Substitution Values |
+|-----------------------------------------------------------------------------|-------------|-------------------------------------------------------------------------------------------------------|------------------------------|
+| http://pdf.nspop.dk/fgvhr/20241001/digital/BekraeftelseRegistreringFravalg  | *Test*      | - `linkTilSundhedDk1`<br> - `linkTilSundhedDk2`<br> - `ikrafttraedelsesdato`                          | - `date`                     |
+| http://pdf.nspop.dk/fgvhr/20241001/physical/BekraeftelseRegistreringFravalg | *Test*      | - `linkTilSundhedDk1`<br> - `linkTilSundhedDk2`<br> - `ikrafttraedelsesdato`                          | - `date`                     |
+| http://pdf.nspop.dk/fgvhr/20241001/digital/BekraeftelseFortrydelseFravalg   | *Test*      | - `linkTilSundhedDk`                                                                                  | - `date`                     |
+| http://pdf.nspop.dk/fgvhr/20241001/physical/BekraeftelseFortrydelseFravalg  | *Test*      | - `linkTilSundhedDk`                                                                                  | - `date`                     |
+| http://pdf.nspop.dk/fgvhr/20241001/digital/PaamindelseRegistreringFravalg   | *Test*      | - `linkTilSundhedDk`                                                                                  | - `date`                     |
+| http://pdf.nspop.dk/fgvhr/20241001/physical/PaamindelseRegistreringFravalg  | *Test*      | - `linkTilSundhedDk`                                                                                  | - `date`                     |
 
-* `BekraeftelseRegistreringFravalg` (Bekræftelse af registrering af fravalg):
+A description of (generic) optional substitution values:
 
-   Can be used in `template_digital` and `template_physical`. **Not currently available in Prod**.
-
-   Has the following valid substitution values:
-   * `linkTilSundhedDk1`: Hyperlink to reverse the decision.
-   * `linkTilSundhedDk2`: Hyperlink to a page with additional information.
-   * `ikrafttraedelsesdato`: The date from which the decision will become legally binding and operative.
-
-* `BekraeftelseFortrydelseFravalg` (Bekræftelse af registering af fortrydelse af fravalg)
-
-   Can be used in `template_digital` and `template_physical`. **Not currently available in Test/Prod**.
-
-   Has the following valid substitution values:
-   * `linkTilSundhedDk`: Hyperlink to a page with additional information.
-
-* `PaamindelseRegistreringFravalg` (Påmindelse om registreret fravalg)
-
-   Can be used in `template_digital` and `template_physical`. **Not currently available in Test/Prod**.
-
-   Has the following valid substitution values:
-   * `linkTilSundhedDk`: Hyperlink to a page with additional information.
-
----
-
-The following templates also accept an optional `date` parameter
-- `BekraeftelseRegistreringFravalg` 
-- `BekraeftelseFortrydelseFravalg`
-- `PaamindelseRegistreringFravalg`
-
-This will override the date specified in the top-left side of the letter. If no `date` is provided, the PDF service will use the current date at the time of PDF generation.
+* `date`: This will override the date specified in the top-left side of the letter. If no `date` is provided, the PDF service will use the current date at the time of PDF generation.
 
 ### Strålfors letter limitations
 You can upload PDF files to SConnect Brevtester (https://brevtest.sconnect.dk/) to verify the template layout. It's important to keep the upper-left section of a Strålfors letter free of any text, as this text won't appear in the printed letter. See figure below. In this instance, the date will be omitted from the printed letter by Strålfors.
