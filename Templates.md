@@ -1,19 +1,39 @@
 ### New templates
 Templates should be sent to Jakob Østergaard Rasmussen (jora@trifork.com).
-Templates should be provided in `DOCX`, `ODT` or similar formats, if they include textual examples such as names, addresses, links, and text intended for replacement with recipient-specific information. Alternatively, templates can be in `PDF` format, if they do not include text that requires later replacement with recipient-specific data. Edible formats like DOCX and ODT are preferred.
+Templates should be provided in `DOCX`, `ODT` or similar formats, if they include textual examples such as names, addresses, links, and text intended for replacement with recipient-specific information. Alternatively, templates can be in `PDF` format, if they do not include text that requires later replacement with recipient-specific data. If sending a PDF with intended dynamic data, please remove lines with dynamic data from the PDF and send that along with an example PDF of the desired result.
+
+Edible formats like DOCX and ODT are preferred.
+
+It can take up to a day for us to prepare a template - based on how complex the template is.
+
+It is possible to update existing templates (besides creating a new one with a new identifier). It may take up to 30 minutes before the updated version is used.
 
 ### Template identifiers
 A PDF template is uniquely identified by a string identifier, which is used in HTTP POST requests to specify the exact templates for physical and digital letters, denoted by the keys `template_digital` and `template_physical`.
 
+The `template_digital` key may not be empty, while `template_physical` can be omitted if physical post is not desired.
+
 #### Existing Templates
-| Identifier                                                                  | Available   | Mandatory Substitution Values                                                                         | Optional Substitution Values |
-|-----------------------------------------------------------------------------|-------------|-------------------------------------------------------------------------------------------------------|------------------------------|
-| http://pdf.nspop.dk/fgvhr/20241001/digital/BekraeftelseRegistreringFravalg  | *Test*      | - `linkTilSundhedDk1`<br> - `linkTilSundhedDk2`<br> - `ikrafttraedelsesdato`                          | - `date`                     |
-| http://pdf.nspop.dk/fgvhr/20241001/physical/BekraeftelseRegistreringFravalg | *Test*      | - `linkTilSundhedDk1`<br> - `linkTilSundhedDk2`<br> - `ikrafttraedelsesdato`                          | - `date`                     |
-| http://pdf.nspop.dk/fgvhr/20241001/digital/BekraeftelseFortrydelseFravalg   | *Test*      | - `linkTilSundhedDk`                                                                                  | - `date`                     |
-| http://pdf.nspop.dk/fgvhr/20241001/physical/BekraeftelseFortrydelseFravalg  | *Test*      | - `linkTilSundhedDk`                                                                                  | - `date`                     |
-| http://pdf.nspop.dk/fgvhr/20241001/digital/PaamindelseRegistreringFravalg   | *Test*      | - `linkTilSundhedDk`                                                                                  | - `date`                     |
-| http://pdf.nspop.dk/fgvhr/20241001/physical/PaamindelseRegistreringFravalg  | *Test*      | - `linkTilSundhedDk`                                                                                  | - `date`                     |
+
+__Test__
+| Identifier                                                                  | Mandatory Substitution Values                                                                         | Optional Substitution Values |
+|-----------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|------------------------------|
+| http://pdf.nspop.dk/fgvhr/20241001/digital/BekraeftelseRegistreringFravalg  | - `linkTilSundhedDk1`<br> - `linkTilSundhedDk2`<br> - `ikrafttraedelsesdato`                          | - `date`                     |
+| http://pdf.nspop.dk/fgvhr/20241001/physical/BekraeftelseRegistreringFravalg | - `linkTilSundhedDk1`<br> - `linkTilSundhedDk2`<br> - `ikrafttraedelsesdato`                          | - `date`                     |
+| http://pdf.nspop.dk/fgvhr/20241001/digital/BekraeftelseFortrydelseFravalg   | - `linkTilSundhedDk`                                                                                  | - `date`                     |
+| http://pdf.nspop.dk/fgvhr/20241001/physical/BekraeftelseFortrydelseFravalg  | - `linkTilSundhedDk`                                                                                  | - `date`                     |
+| http://pdf.nspop.dk/fgvhr/20241001/digital/PaamindelseRegistreringFravalg   | - `linkTilSundhedDk`                                                                                  | - `date`                     |
+| http://pdf.nspop.dk/fgvhr/20241001/physical/PaamindelseRegistreringFravalg  | - `linkTilSundhedDk`                                                                                  | - `date`                     |
+
+__Prod__
+| Identifier                                                                  | Mandatory Substitution Values                                                                         | Optional Substitution Values |
+|-----------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|------------------------------|
+| fgvhr/20241218/digital/BekraeftelseRegistreringFravalg                      | - `ikrafttraedelsesdato`                                                                              | - `date`                     |
+| fgvhr/20241218/physical/BekraeftelseRegistreringFravalg                     | - `ikrafttraedelsesdato`                                                                              | - `date`                     |
+| fgvhr/20241218/digital/BekraeftelseFortrydelseFravalg                       |                                                                                                       | - `date`                     |
+| fgvhr/20241218/physical/BekraeftelseFortrydelseFravalg                      |                                                                                                       | - `date`                     |
+| fgvhr/20241218/digital/PaamindelseRegistreringFravalg                       |                                                                                                       | - `date`                     |
+| fgvhr/20241218/physical/PaamindelseRegistreringFravalg                      |                                                                                                       | - `date`                     |
 
 A description of (generic) optional substitution values:
 
