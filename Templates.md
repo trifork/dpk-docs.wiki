@@ -24,6 +24,12 @@ __Test__
 | http://pdf.nspop.dk/fgvhr/20241001/physical/BekraeftelseFortrydelseFravalg  | - `linkTilSundhedDk`                                                                                  | - `date`                     |
 | http://pdf.nspop.dk/fgvhr/20241001/digital/PaamindelseRegistreringFravalg   | - `linkTilSundhedDk`                                                                                  | - `date`                     |
 | http://pdf.nspop.dk/fgvhr/20241001/physical/PaamindelseRegistreringFravalg  | - `linkTilSundhedDk`                                                                                  | - `date`                     |
+| fgvhr/20241218/digital/BekraeftelseRegistreringFravalg                      | - `ikrafttraedelsesdato`                                                                              | - `date`                     |
+| fgvhr/20241218/physical/BekraeftelseRegistreringFravalg                     | - `ikrafttraedelsesdato`                                                                              | - `date`                     |
+| fgvhr/20241218/digital/BekraeftelseFortrydelseFravalg                       |                                                                                                       | - `date`                     |
+| fgvhr/20241218/physical/BekraeftelseFortrydelseFravalg                      |                                                                                                       | - `date`                     |
+| fgvhr/20241218/digital/PaamindelseRegistreringFravalg                       |                                                                                                       | - `date`                     |
+| fgvhr/20241218/physical/PaamindelseRegistreringFravalg                      |                                                                                                       | - `date`                     |
 
 __Prod__
 | Identifier                                                                  | Mandatory Substitution Values                                                                         | Optional Substitution Values |
