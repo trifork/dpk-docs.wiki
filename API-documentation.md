@@ -6,7 +6,7 @@ Send a POST request to:
 
 The endpoint expects `Content-Type` to be `application/json` and will respond with HTTP code 415 if not set.
 
-The POST request requires a JSON body containing:
+The POST request requires a JSON body, that is UTF-8 encoded, containing:
 
 * **recipient_list**: An array of recipients containing details of each recipient, including:
   * **message_id**: UUID of message
