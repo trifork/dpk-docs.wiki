@@ -11,21 +11,21 @@ The POST request requires a JSON body, that is UTF-8 encoded, containing:
 * **recipient_list**: An array of recipients containing details of each recipient, including:
   * **message_id**: UUID of message
   * **recipient_identifier**: Recipient's CPR number
-  * **recipient_identifier_source**: Identifier source, currently only "CPR" is supported [Optional]
+  * **recipient_identifier_source**: Identifier source, currently only "CPR" is supported **[Optional]**
   * **recipient_firstname**: Recipient's first name
   * **recipient_lastname**: Recipient's last name
-  * **recipient_address**: Street name and house numbering of recipient
-  * **recipient_city**: Recipient's city of residence according to postal code, postal district
-  * **recipient_postal_code**: Recipient's postal code
-  * **recipient_details**: Key-value pair with recipient specific details to put on the letter [Optional]
+  * **recipient_address**: Street name and house numbering of recipient **[Optional - if template_physical is unspecified]**
+  * **recipient_city**: Recipient's city of residence according to postal code, postal district **[Optional - if template_physical is unspecified]**
+  * **recipient_postal_code**: Recipient's postal code **[Optional - if template_physical is unspecified]**
+  * **recipient_details**: Key-value pair with recipient specific details to put on the letter **[Optional]**
 * **template_digital**: The string identifier of the digital template to be used to generate letters
-* **template_physical**: The string identifier of the physical template to be used to generate letters [Optional]
-* **send_date_time**: The date and time when the letter should be sent in the format "dd-MM-yyyy HH:mm:ss Z" (e.g. "21-02-2024 11:12:54 +0100"). [Optional]
-* **template_substitution_values**: Key-value pair with any substitution values to be used in the letters. [Optional]
+* **template_physical**: The string identifier of the physical template to be used to generate letters **[Optional]**
+* **send_date_time**: The date and time when the letter should be sent in the format "dd-MM-yyyy HH:mm:ss Z" (e.g. "21-02-2024 11:12:54 +0100"). **[Optional]**
+* **template_substitution_values**: Key-value pair with any substitution values to be used in the letters. **[Optional]**
 
 Optional fields can be omitted or left with a blank value.
 
-If `template_physical` is left out the system will not send out physical letters (Strålfors).
+If `template_physical` is omitted, the system will not send out physical letters (Strålfors). If specified, address information (`recipient_address`, `recipient_city`, and `recipient_postal_code`) **must** be specified.
 
 If `send_date_time` is not specified, the message will be sent at the time the request was received (i.e., as soon as possible).
 
