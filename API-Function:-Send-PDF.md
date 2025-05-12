@@ -1,5 +1,9 @@
 # Send PDF
 
+The endpoint is reachable at `/api/v1/sendPDF`
+
+Instructs the service to generate a PDF using the specified template(s) and request details and then send it to either Digital Post (digital letter) or Strålfors (physical letter).
+
 The endpoint expects `Content-Type` to be `application/json` and will respond with HTTP code 415 if not set.
 
 The POST request requires a JSON body, that is UTF-8 encoded, containing:
@@ -30,6 +34,8 @@ It is possible to override a `template_substitution_values` value on a recipient
 Dates provided in `recipient_details` must have format "YYYY-MM-DD".
 
 ### Example of POST Request
+
+POST `https://dpk.test.tcs.trifork.cloud/api/v1/sendPDF`
 
 ```json
 {
