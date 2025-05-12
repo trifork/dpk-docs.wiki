@@ -1,8 +1,7 @@
-### SendPDF POST endpoint
-Send a POST request to:
+# API Endpoints
 
-- Test: [https://dpk.test.tcs.trifork.cloud/api/v1/sendPDF](https://dpk.test.tcs.trifork.cloud/api/v1/sendPDF)
-- Prod: [https://dpk.prod.trifork.cloud/api/v1/sendPDF](https://dpk.prod.trifork.cloud/api/v1/sendPDF)
+- Test: [https://dpk.test.tcs.trifork.cloud/](https://dpk.test.tcs.trifork.cloud/)
+- Prod: [https://dpk.prod.trifork.cloud/api/](https://dpk.prod.trifork.cloud/)
 
 ### Get Message Status GET endpoint
 
@@ -28,11 +27,10 @@ This endpoint can be used to get the __current__ status of all messages that wer
 
 The endpoint can be reached at `api/v1/messages-of-status`.
 
-### Authentication
+# Authentication
 To authenticate with the service, two requirements must be met:
 
 1. **System Certificate**: This certificate is necessary for the TLS handshake (mutual TLS).
-
 2. **Whitelisted IP Address**: The calling IP address must also be whitelisted by the server.
 
 Both of these authentication processes are manual processes and can be completed by contacting a team member.
