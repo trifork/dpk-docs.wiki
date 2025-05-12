@@ -50,4 +50,3 @@ The following request error codes may be returned by the system:
 | **BAD_CERTIFICATE**            | The provided TLS certificate contained invalid information                                       | 401    |
 | **INVALID_MESSAGEID**          | The `messageId` query parameter was malformed                                                    | 400    |
 | **NOT_FOUND_MESSAGEID**        | The specified message ID could not be found or was not sent by calling system                    | 404    |
-| **INVALID_JSON_BODY**          | The internal json deserialiser was unable to parse the body as valid json                        | 400    |
