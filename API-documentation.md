@@ -3,7 +3,7 @@
 - Test: [https://dpk.test.tcs.trifork.cloud/](https://dpk.test.tcs.trifork.cloud/)
 - Prod: [https://dpk.prod.trifork.cloud/api/](https://dpk.prod.trifork.cloud/)
 
-With the following services:
+With the following functions/services:
 
 * [SendPDF](https://github.com/trifork/dpk-docs/wiki/API-Function:-Send-PDF): `/api/v1/sendPDF`
 * [Get Messages](https://github.com/trifork/dpk-docs/wiki/API-Function:-Get-Message-Status): `api/v1/messages-status`
