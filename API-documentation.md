@@ -3,29 +3,11 @@
 - Test: [https://dpk.test.tcs.trifork.cloud/](https://dpk.test.tcs.trifork.cloud/)
 - Prod: [https://dpk.prod.trifork.cloud/api/](https://dpk.prod.trifork.cloud/)
 
-### Get Message Status GET endpoint
+With the following services:
 
-This endpoint can be used to get the __current__ status of a message.
-
-The endpoint can be reached at `api/v1/message-status` and takes `messageId` as a query parameter, specifying the message to find status of.
-
-The reply will be in JSON format:
-```json
-{
-    "status": "Success",
-    "result": {
-        "messageId": "6dcbd8f8-cb0e-475a-848b-fe45516b5a22",
-        "status": "DELIVERED",
-        "date": "2025-05-12 10:45:00"
-    }
-}
-```
-
-### Get Messages of Status GET endpoint
-
-This endpoint can be used to get the __current__ status of all messages that were sent to the service in the specified time period.
-
-The endpoint can be reached at `api/v1/messages-of-status`.
+* [SendPDF](https://github.com/trifork/dpk-docs/wiki/API-Function:-Send-PDF): `/api/v1/sendPDF`
+* [Get Messages](https://github.com/trifork/dpk-docs/wiki/API-Function:-Get-Message-Status): `api/v1/messages-status`
+* [Get Messages of Status](https://github.com/trifork/dpk-docs/wiki/API-Function:-Get-Messages-of-Status): `api/v1/messages-of-status`
 
 # Authentication
 To authenticate with the service, two requirements must be met:
