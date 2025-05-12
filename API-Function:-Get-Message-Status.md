@@ -20,6 +20,18 @@ Returns the following json content:
 }
 ```
 
+### Status Types
+
+A message can be in one of the following states:
+
+| Status     | Description                                                                                                        |
+|------------|--------------------------------------------------------------------------------------------------------------------|
+| PENDING    | Waiting to be dispatched by the dispatcher service                                                                 |
+| DISPATCHED | Dispatched to Digital Post and waiting for receipt                                                                 |
+| DELIVERED  | Delivered to Digital Post or Strålfors                                                                             |
+| FAILED     | Failed to deliver and/or dispatch, see the status info field                                                       |
+| IGNORED    | Caller attempted to send to Digital Post but recipient is non-digital and no backup/physical template is specified |
+
 ## Errors
 
 In case of an error, the service responds with a status code `40x` or `50x` and corresponding JSON value:
