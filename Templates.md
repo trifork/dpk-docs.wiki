@@ -31,6 +31,7 @@ __Test__
 | fgvhr/20241218/digital/PaamindelseRegistreringFravalg                       |                                                                                                       | - `date`                     |
 | fgvhr/20241218/physical/PaamindelseRegistreringFravalg                      |                                                                                                       | - `date`                     |
 | DLTG/20250523/digital/Graviditetsoplysninger                      |                                                                                                       | - `date`                     |
+| DLTG/20250523/physical/Graviditetsoplysninger                      |                                                                                                       | - `date`                     |
 
 __Prod__
 | Identifier                                                                  | Mandatory Substitution Values                                                                         | Optional Substitution Values |
