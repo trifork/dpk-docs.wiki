@@ -35,6 +35,8 @@ __Test__
 | SDS-DPA-Sandbox-skabelon                      | - `flettefelt1`<br>   - `flettefelt2`<br> - `flettefelt3`                                                                                                    | - `date`                     |
 | DDTV/20250910/digital/informationsbrev                      |                                                                                                       | - `date`                     |
 | DDTV/20250910/digital/paamindelsesbrev                      |                                                                                                       | - `date`                     |
+| DDTV/20250910/digital/bekraeftelsesbrev                      | - `organisation`                                                                                                      | - `date`                     |
+| DDTV/20250910/digital/afvisningsbrev_t1                      | - `organisation`                                                                                                      | - `date`                     |
 
 __Prod__
 | Identifier                                                                  | Mandatory Substitution Values                                                                         | Optional Substitution Values |
