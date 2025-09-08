@@ -34,6 +34,7 @@ __Test__
 | DLTG/20250523/physical/Graviditetsoplysninger                      |                                                                                                       | - `date`                     |
 | SDS-DPA-Sandbox-skabelon                      | - `flettefelt1`<br>   - `flettefelt2`<br> - `flettefelt3`                                                                                                    | - `date`                     |
 | DDTV/20250910/digital/informationsbrev                      |                                                                                                       | - `date`                     |
+| DDTV/20250910/digital/paamindelsesbrev                      |                                                                                                       | - `date`                     |
 
 __Prod__
 | Identifier                                                                  | Mandatory Substitution Values                                                                         | Optional Substitution Values |
