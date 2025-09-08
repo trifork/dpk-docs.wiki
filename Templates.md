@@ -63,7 +63,7 @@ The iText library, which is employed for rendering PDF files, comes with a prede
 * zapfdingbats
 * symbol 
 
-Currently, two additional fonts have been added to support the fonts utilized in the provided templates:
+Currently, four additional fonts have been added to support the fonts utilized in the provided templates:
 * calibri
 * corbel
 * segoe-ui
