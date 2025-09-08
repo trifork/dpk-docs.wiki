@@ -66,6 +66,8 @@ The iText library, which is employed for rendering PDF files, comes with a prede
 Currently, two additional fonts have been added to support the fonts utilized in the provided templates:
 * calibri
 * corbel
+* segoe-ui
+* segoe-ui-black
 
 Utilizing fonts not listed above will require additional configuration effort for templates compared to using fonts that are already registered. This will be reflected in the amount of hours spent configuring new templates.
 
