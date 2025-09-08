@@ -32,6 +32,7 @@ __Test__
 | fgvhr/20241218/physical/PaamindelseRegistreringFravalg                      |                                                                                                       | - `date`                     |
 | DLTG/20250523/digital/Graviditetsoplysninger                      |                                                                                                       | - `date`                     |
 | DLTG/20250523/physical/Graviditetsoplysninger                      |                                                                                                       | - `date`                     |
+| SDS-DPA-Sandbox-skabelon                      | - `flettefelt1`<br>   - `flettefelt2`<br> - `flettefelt3`                                                                                                    |                      |
 | DDTV/20250910/digital/informationsbrev                      |                                                                                                       | - `date`                     |
 
 __Prod__
