@@ -18,27 +18,21 @@ The `template_digital` key may not be empty, while `template_physical` can be om
 __Test__
 | Identifier                                                                  | Mandatory Substitution Values                                                                         | Optional Substitution Values |
 |-----------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|------------------------------|
-| http://pdf.nspop.dk/fgvhr/20241001/digital/BekraeftelseRegistreringFravalg  | - `linkTilSundhedDk1`<br> - `linkTilSundhedDk2`<br> - `ikrafttraedelsesdato`                          | - `date`                     |
-| http://pdf.nspop.dk/fgvhr/20241001/physical/BekraeftelseRegistreringFravalg | - `linkTilSundhedDk1`<br> - `linkTilSundhedDk2`<br> - `ikrafttraedelsesdato`                          | - `date`                     |
-| http://pdf.nspop.dk/fgvhr/20241001/digital/BekraeftelseFortrydelseFravalg   | - `linkTilSundhedDk`                                                                                  | - `date`                     |
-| http://pdf.nspop.dk/fgvhr/20241001/physical/BekraeftelseFortrydelseFravalg  | - `linkTilSundhedDk`                                                                                  | - `date`                     |
-| http://pdf.nspop.dk/fgvhr/20241001/digital/PaamindelseRegistreringFravalg   | - `linkTilSundhedDk`                                                                                  | - `date`                     |
-| http://pdf.nspop.dk/fgvhr/20241001/physical/PaamindelseRegistreringFravalg  | - `linkTilSundhedDk`                                                                                  | - `date`                     |
 | fgvhr/20241218/digital/BekraeftelseRegistreringFravalg                      | - `ikrafttraedelsesdato`                                                                              | - `date`                     |
 | fgvhr/20241218/physical/BekraeftelseRegistreringFravalg                     | - `ikrafttraedelsesdato`                                                                              | - `date`                     |
 | fgvhr/20241218/digital/BekraeftelseFortrydelseFravalg                       |                                                                                                       | - `date`                     |
 | fgvhr/20241218/physical/BekraeftelseFortrydelseFravalg                      |                                                                                                       | - `date`                     |
 | fgvhr/20241218/digital/PaamindelseRegistreringFravalg                       |                                                                                                       | - `date`                     |
 | fgvhr/20241218/physical/PaamindelseRegistreringFravalg                      |                                                                                                       | - `date`                     |
-| DLTG/20250523/digital/Graviditetsoplysninger                      |                                                                                                       | - `date`                     |
-| DLTG/20250523/physical/Graviditetsoplysninger                      |                                                                                                       | - `date`                     |
-| SDS-DPA-Sandbox-skabelon                      | - `flettefelt1`<br>   - `flettefelt2`<br> - `flettefelt3`                                                                                                    | - `date`                     |
-| DDTV/20250910/digital/informationsbrev                      |                                                                                                       | - `date`                     |
-| DDTV/20250910/physical/informationsbrev                      |                                                                                                       | - `date`                     |
-| DDTV/20250910/digital/paamindelsesbrev                      |                                                                                                       | - `date`                     |
-| DDTV/20250910/digital/bekraeftelsesbrev                      | - `organisation`                                                                                                      | - `date`                     |
-| DDTV/20250910/digital/afvisningsbrev_t1                      | - `organisation`                                                                                                      | - `date`                     |
-| DDTV/20250910/digital/afvisningsbrev_t2                      | - `organisation`                                                                                                      | - `date`                     |
+| DLTG/20250523/digital/Graviditetsoplysninger                      |                                                                                                       |                     |
+| DLTG/20250523/physical/Graviditetsoplysninger                      |                                                                                                       |                     |
+| SDS-DPA-Sandbox-skabelon                      | - `flettefelt1`<br>   - `flettefelt2`<br> - `flettefelt3`                                                                                                    |                      |
+| DDTV/20250910/digital/informationsbrev                      |                                                                                                       |                      |
+| DDTV/20250910/physical/informationsbrev                      |                                                                                                       |                      |
+| DDTV/20250910/digital/paamindelsesbrev                      |                                                                                                       |                      |
+| DDTV/20250910/digital/bekraeftelsesbrev                      | - `organisation`                                                                                                      |                      |
+| DDTV/20250910/digital/afvisningsbrev_t1                      | - `organisation`                                                                                                      |                      |
+| DDTV/20250910/digital/afvisningsbrev_t2                      | - `organisation`                                                                                                      |                      |
 
 __Prod__
 | Identifier                                                                  | Mandatory Substitution Values                                                                         | Optional Substitution Values |
