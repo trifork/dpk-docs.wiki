@@ -46,7 +46,7 @@ __Prod__
 
 A description of (generic) optional substitution values:
 
-* `date`: This will override the date specified in the top-left side of the letter. If no `date` is provided, the PDF service will use the current date at the time of PDF generation.
+* `date`: This will override the date specified in the top-left side of the letter. If no `date` is provided, the PDF service will use the current date at the time of PDF generation. Giving this value in a template that does not expect it _will not_ give a validation error but will not be inserted in the letter.
 
 ### Strålfors letter limitations
 You can upload PDF files to SConnect Brevtester (https://brevtest.sconnect.dk/) to verify the template layout. It's important to keep the upper-left section of a Strålfors letter free of any text, as this text won't appear in the printed letter. See figure below. In this instance, the date will be omitted from the printed letter by Strålfors.
