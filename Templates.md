@@ -33,6 +33,7 @@ __Test__
 | DDTV/20250910/digital/bekraeftelsesbrev                      | - `organisation`                                                                                                      |                      |
 | DDTV/20250910/digital/afvisningsbrev_t1                      | - `organisation`                                                                                                      |                      |
 | DDTV/20250910/digital/afvisningsbrev_t2                      | - `organisation`                                                                                                      |                      |
+| DDTV/20250910/digital/afvisningsbrev_t3                      | - `organisation`                                                                                                      |                      |
 
 __Prod__
 | Identifier                                                                  | Mandatory Substitution Values                                                                         | Optional Substitution Values |
