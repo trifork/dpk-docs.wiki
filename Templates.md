@@ -39,6 +39,14 @@ __Test__
 | DDTV/20250910/physical/afvisningsbrev_t1                      | - `organisation`                                                                                                      |                      |
 | DDTV/20250910/physical/afvisningsbrev_t2                      | - `organisation`                                                                                                      |                      |
 | DDTV/20250910/physical/afvisningsbrev_t3                      | - `organisation`                                                                                                      |                      |
+| ODR/20250911/digital/18aarHarTagetStilling                      |                                                                                                       | - `date`             |
+| ODR/20250911/digital/18aarIkkeTagetStilling                      |                                                                                                       | - `date`             |
+| ODR/20250911/digital/IndrejstHarTagetStilling                      |                                                                                                       | - `date`             |
+| ODR/20250911/digital/IndrejstIkkeTagetStilling                      |                                                                                                       | - `date`             |
+| ODR/20250911/physical/18aarHarTagetStilling                      |                                                                                                       | - `date`             |
+| ODR/20250911/physical/18aarIkkeTagetStilling                      |                                                                                                       | - `date`             |
+| ODR/20250911/physical/IndrejstHarTagetStilling                      |                                                                                                       | - `date`             |
+| ODR/20250911/physical/IndrejstIkkeTagetStilling                      |                                                                                                       | - `date`             |
 
 __Prod__
 | Identifier                                                                  | Mandatory Substitution Values                                                                         | Optional Substitution Values |
