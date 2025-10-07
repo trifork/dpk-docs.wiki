@@ -26,7 +26,7 @@ __Test__
 | fgvhr/20241218/physical/PaamindelseRegistreringFravalg                      |                                                                                                       | - `date`                     |
 | DLTG/20250523/digital/Graviditetsoplysninger                      | - `NyesteTermin`                                                                                                      |                     |
 | DLTG/20250523/physical/Graviditetsoplysninger                      | - `NyesteTermin`                                                                                                       |                     |
-| SDS-DPA-Sandbox-skabelon                      | - `flettefelt1`<br>   - `flettefelt2`<br> - `flettefelt3`                                                                                                    |                      |
+| SDS-DPA-Sandbox-skabelon                      | - `flettefelt1`<br>   - `flettefelt2`<br> - `flettefelt3`                                                                                                    | - `date`                     |
 | DDTV/20250910/digital/informationsbrev                      |                                                                                                       | - `date`                     |
 | DDTV/20250910/digital/paamindelsesbrev                      |                                                                                                       |                      |
 | DDTV/20250910/digital/bekraeftelsesbrev                      | - `organisation`                                                                                                      |                      |
