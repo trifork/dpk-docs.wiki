@@ -6,7 +6,7 @@ Edible formats like DOCX and ODT are preferred.
 
 It can take up to a day for us to prepare a template - based on how complex the template is.
 
-It is possible to update existing templates (besides creating a new one with a new identifier). It may take up to 30 minutes before the updated version is used.
+It is possible to update existing templates (besides creating a new one with a new identifier). It may take up to 30 minutes before the updated version is used after deployment.
 
 ### Template identifiers
 A PDF template is uniquely identified by a string identifier, which is used in HTTP POST requests to specify the exact templates for physical and digital letters, denoted by the keys `template_digital` and `template_physical`.
@@ -24,16 +24,16 @@ __Test__
 | fgvhr/20241218/physical/BekraeftelseFortrydelseFravalg                      |                                                                                                       | - `date`                     |
 | fgvhr/20241218/digital/PaamindelseRegistreringFravalg                       |                                                                                                       | - `date`                     |
 | fgvhr/20241218/physical/PaamindelseRegistreringFravalg                      |                                                                                                       | - `date`                     |
-| DLTG/20250523/digital/Graviditetsoplysninger                      |                                                                                                       |                     |
-| DLTG/20250523/physical/Graviditetsoplysninger                      |                                                                                                       |                     |
+| DLTG/20250523/digital/Graviditetsoplysninger                      | - `NyesteTermin`                                                                                                      |                     |
+| DLTG/20250523/physical/Graviditetsoplysninger                      | - `NyesteTermin`                                                                                                       |                     |
 | SDS-DPA-Sandbox-skabelon                      | - `flettefelt1`<br>   - `flettefelt2`<br> - `flettefelt3`                                                                                                    |                      |
-| DDTV/20250910/digital/informationsbrev                      |                                                                                                       |                      |
+| DDTV/20250910/digital/informationsbrev                      |                                                                                                       | - `date`                     |
 | DDTV/20250910/digital/paamindelsesbrev                      |                                                                                                       |                      |
 | DDTV/20250910/digital/bekraeftelsesbrev                      | - `organisation`                                                                                                      |                      |
 | DDTV/20250910/digital/afvisningsbrev_t1                      | - `organisation`                                                                                                      |                      |
 | DDTV/20250910/digital/afvisningsbrev_t2                      | - `organisation`                                                                                                      |                      |
 | DDTV/20250910/digital/afvisningsbrev_t3                      | - `organisation`                                                                                                      |                      |
-| DDTV/20250910/physical/informationsbrev                      |                                                                                                       |                      |
+| DDTV/20250910/physical/informationsbrev                      |                                                                                                       | - `date`                     |
 | DDTV/20250910/physical/paamindelsesbrev                      |                                                                                                       |                      |
 | DDTV/20250910/physical/bekraeftelsesbrev                      | - `organisation`                                                                                                      |                      |
 | DDTV/20250910/physical/afvisningsbrev_t1                      | - `organisation`                                                                                                      |                      |
