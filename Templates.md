@@ -57,6 +57,14 @@ __Prod__
 | fgvhr/20241218/physical/BekraeftelseFortrydelseFravalg                      |                                                                                                       | - `date`                     |
 | fgvhr/20241218/digital/PaamindelseRegistreringFravalg                       |                                                                                                       | - `date`                     |
 | fgvhr/20241218/physical/PaamindelseRegistreringFravalg                      |                                                                                                       | - `date`                     |
+ [ODR/20250911/digital/18aarHarTagetStilling](https://github.com/trifork/dpk-docs/blob/main/templates/ODR/odr_18_taget_stilling_digital.pdf)                      |                                                                                                       | - `date`             |
+| [ODR/20250911/digital/18aarIkkeTagetStilling](https://github.com/trifork/dpk-docs/blob/main/templates/ODR/odr_18_ikke_taget_stilling_digital.pdf)                      |                                                                                                       | - `date`             |
+| [ODR/20250911/digital/IndrejstHarTagetStilling](https://github.com/trifork/dpk-docs/blob/main/templates/ODR/odr_indrejst_taget_stilling_digital.pdf)                      |                                                                                                       | - `date`             |
+| [ODR/20250911/digital/IndrejstIkkeTagetStilling](https://github.com/trifork/dpk-docs/blob/main/templates/ODR/odr_indrejst_ikke_taget_stilling_digital.pdf)                      |                                                                                                       | - `date`             |
+| ODR/20250911/physical/18aarHarTagetStilling                      |                                                                                                       | - `date`             |
+| ODR/20250911/physical/18aarIkkeTagetStilling                      |                                                                                                       | - `date`             |
+| ODR/20250911/physical/IndrejstHarTagetStilling                      |                                                                                                       | - `date`             |
+| ODR/20250911/physical/IndrejstIkkeTagetStilling                      |                                                                                                       | - `date`             |
 
 A description of (generic) optional substitution values:
 
