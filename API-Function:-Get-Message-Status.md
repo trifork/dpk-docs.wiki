@@ -6,9 +6,9 @@ Returns the latest status of a message. It is only possible to see the status of
 
 ## Example
 
-GET `https://dpk.test.tcs.trifork.cloud/api/v1/message-status?messageId=6dcbd8f8-cb0e-475a-848b-fe45516b5a22`
+GET `https://dpk.test.tcs.trifork.cloud/api/v1/message-status?messageId=<MessageId>`
 
-Returns the following json content:
+Returns the following json content (example):
 ```json
 {
     "status": "Success",
