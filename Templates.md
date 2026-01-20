@@ -13,6 +13,8 @@ A PDF template is uniquely identified by a string identifier, which is used in H
 
 The `template_digital` key may not be empty, while `template_physical` can be omitted if physical post is not desired.
 
+A template must be configured to support physical post, since it needs additional configuration for sending to Strålfors.
+
 #### Existing Templates
 
 __Test__
