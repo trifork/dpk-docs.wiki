@@ -17,6 +17,24 @@ A template must be configured to support physical post, since it needs additiona
 
 #### Existing Templates
 
+__Prod__
+| Identifier                                                                  | Mandatory Substitution Values                                                                         | Optional Substitution Values |
+|-----------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|------------------------------|
+| fgvhr/20241218/digital/BekraeftelseRegistreringFravalg                      | - `ikrafttraedelsesdato`                                                                              | - `date`                     |
+| fgvhr/20241218/physical/BekraeftelseRegistreringFravalg                     | - `ikrafttraedelsesdato`                                                                              | - `date`                     |
+| fgvhr/20241218/digital/BekraeftelseFortrydelseFravalg                       |                                                                                                       | - `date`                     |
+| fgvhr/20241218/physical/BekraeftelseFortrydelseFravalg                      |                                                                                                       | - `date`                     |
+| fgvhr/20241218/digital/PaamindelseRegistreringFravalg                       |                                                                                                       | - `date`                     |
+| fgvhr/20241218/physical/PaamindelseRegistreringFravalg                      |                                                                                                       | - `date`                     |
+ [ODR/20250911/digital/18aarHarTagetStilling](https://github.com/trifork/dpk-docs/blob/main/templates/ODR/odr_18_taget_stilling_digital.pdf)                      |                                                                                                       | - `date`             |
+| [ODR/20250911/digital/18aarIkkeTagetStilling](https://github.com/trifork/dpk-docs/blob/main/templates/ODR/odr_18_ikke_taget_stilling_digital.pdf)                      |                                                                                                       | - `date`             |
+| [ODR/20250911/digital/IndrejstHarTagetStilling](https://github.com/trifork/dpk-docs/blob/main/templates/ODR/odr_indrejst_taget_stilling_digital.pdf)                      |                                                                                                       | - `date`             |
+| [ODR/20250911/digital/IndrejstIkkeTagetStilling](https://github.com/trifork/dpk-docs/blob/main/templates/ODR/odr_indrejst_ikke_taget_stilling_digital.pdf)                      |                                                                                                       | - `date`             |
+| ODR/20250911/physical/18aarHarTagetStilling                      |                                                                                                       | - `date`             |
+| ODR/20250911/physical/18aarIkkeTagetStilling                      |                                                                                                       | - `date`             |
+| ODR/20250911/physical/IndrejstHarTagetStilling                      |                                                                                                       | - `date`             |
+| ODR/20250911/physical/IndrejstIkkeTagetStilling                      |                                                                                                       | - `date`             |
+
 __Test__
 | Identifier                                                                  | Mandatory Substitution Values                                                                         | Optional Substitution Values |
 |-----------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|------------------------------|
@@ -50,27 +68,9 @@ __Test__
 | ODR/20250911/physical/IndrejstHarTagetStilling                      |                                                                                                       | - `date`             |
 | ODR/20250911/physical/IndrejstIkkeTagetStilling                      |                                                                                                       | - `date`             |
 
-__Prod__
-| Identifier                                                                  | Mandatory Substitution Values                                                                         | Optional Substitution Values |
-|-----------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|------------------------------|
-| fgvhr/20241218/digital/BekraeftelseRegistreringFravalg                      | - `ikrafttraedelsesdato`                                                                              | - `date`                     |
-| fgvhr/20241218/physical/BekraeftelseRegistreringFravalg                     | - `ikrafttraedelsesdato`                                                                              | - `date`                     |
-| fgvhr/20241218/digital/BekraeftelseFortrydelseFravalg                       |                                                                                                       | - `date`                     |
-| fgvhr/20241218/physical/BekraeftelseFortrydelseFravalg                      |                                                                                                       | - `date`                     |
-| fgvhr/20241218/digital/PaamindelseRegistreringFravalg                       |                                                                                                       | - `date`                     |
-| fgvhr/20241218/physical/PaamindelseRegistreringFravalg                      |                                                                                                       | - `date`                     |
- [ODR/20250911/digital/18aarHarTagetStilling](https://github.com/trifork/dpk-docs/blob/main/templates/ODR/odr_18_taget_stilling_digital.pdf)                      |                                                                                                       | - `date`             |
-| [ODR/20250911/digital/18aarIkkeTagetStilling](https://github.com/trifork/dpk-docs/blob/main/templates/ODR/odr_18_ikke_taget_stilling_digital.pdf)                      |                                                                                                       | - `date`             |
-| [ODR/20250911/digital/IndrejstHarTagetStilling](https://github.com/trifork/dpk-docs/blob/main/templates/ODR/odr_indrejst_taget_stilling_digital.pdf)                      |                                                                                                       | - `date`             |
-| [ODR/20250911/digital/IndrejstIkkeTagetStilling](https://github.com/trifork/dpk-docs/blob/main/templates/ODR/odr_indrejst_ikke_taget_stilling_digital.pdf)                      |                                                                                                       | - `date`             |
-| ODR/20250911/physical/18aarHarTagetStilling                      |                                                                                                       | - `date`             |
-| ODR/20250911/physical/18aarIkkeTagetStilling                      |                                                                                                       | - `date`             |
-| ODR/20250911/physical/IndrejstHarTagetStilling                      |                                                                                                       | - `date`             |
-| ODR/20250911/physical/IndrejstIkkeTagetStilling                      |                                                                                                       | - `date`             |
-
 A description of (generic) optional substitution values:
 
-* `date`: This will override the date specified in the top-left side of the letter. If no `date` is provided, the PDF service will use the current date at the time of PDF generation. Giving this value in a template that does not expect it _will not_ give a validation error but will not be inserted in the letter.
+* `date`: This will override the date specified in the top-left/right side of the letter. If no `date` is provided, the PDF service will use the current date at the time of PDF generation. Giving this value in a template that does not expect it _will not_ give a validation error but will not be inserted in the letter.
 
 ### Strålfors letter limitations
 You can upload PDF files to SConnect Brevtester (https://brevtest.sconnect.dk/) to verify the template layout. It's important to keep the upper-left section of a Strålfors letter free of any text, as this text won't appear in the printed letter. See figure below. In this instance, the date will be omitted from the printed letter by Strålfors.
