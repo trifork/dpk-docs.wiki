@@ -34,6 +34,8 @@ __Prod__
 | ODR/20250911/physical/18aarIkkeTagetStilling                      |                                                                                                       | - `date`             |
 | ODR/20250911/physical/IndrejstHarTagetStilling                      |                                                                                                       | - `date`             |
 | ODR/20250911/physical/IndrejstIkkeTagetStilling                      |                                                                                                       | - `date`             |
+| DLTG/20250523/digital/Graviditetsoplysninger                      | - `NyesteTermin`                                                                                                      |                     |
+| DLTG/20250523/physical/Graviditetsoplysninger                      | - `NyesteTermin`                                                                                                       |                     |
 
 __Test__
 | Identifier                                                                  | Mandatory Substitution Values                                                                         | Optional Substitution Values |
