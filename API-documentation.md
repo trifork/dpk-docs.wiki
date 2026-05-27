@@ -1,9 +1,9 @@
 # API Endpoints
 
-- Test: [https://dpk.test.tcs.trifork.cloud/](https://dpk.test.tcs.trifork.cloud/)
-- Prod: [https://dpk.prod.trifork.cloud/api/](https://dpk.prod.trifork.cloud/)
+- Test: [https://dpk.sds-dpk-test.test1.tcs.trifork.dev](https://dpk.sds-dpk-test.test1.tcs.trifork.dev)
+- Prod: [https://dpk.sds-dpk-prod.prod1.tcs.trifork.dev](https://dpk.sds-dpk-prod.prod1.tcs.trifork.dev)
 
-With the following functions/services:
+With the following services:
 
 * [SendPDF](https://github.com/trifork/dpk-docs/wiki/API-Function:-Send-PDF): `/api/v1/sendPDF`
 * [Get Messages](https://github.com/trifork/dpk-docs/wiki/API-Function:-Get-Message-Status): `api/v1/messages-status`
