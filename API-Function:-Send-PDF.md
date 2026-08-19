@@ -98,13 +98,14 @@ In case of an error, the service responds with a status code `40x` or `50x` and 
 
 The following request error codes may be returned by the system:
 
-| Error Code                     | Description/Reason                                                                               | Status |
-|--------------------------------|--------------------------------------------------------------------------------------------------|:------:|
-| **INTERNAL_ERROR**             | An internal error occured while processing the request                                           | 500    |
-| **BAD_CERTIFICATE**            | The provided TLS certificate contained invalid information                                       | 401    |
-| **BAD_IP**                     | The calling IP address has not been whitelisted                                                  | 401    |
-| **RECIPIENT_VALIDATION_ERROR** | Request contains one or more recipients where validation failed                                  | 400    |
-| **RECIPIENT_ID_ERROR**         | Request contains a duplicated message id                                                         | 400    |
+| Error Code                         | Description/Reason                                                                           | Status |
+|------------------------------------|----------------------------------------------------------------------------------------------|:------:|
+| **INTERNAL_ERROR**                 | An internal error occured while processing the request                                       | 500    |
+| **BAD_CERTIFICATE**                | The provided TLS certificate contained invalid information                                   | 401    |
+| **BAD_IP**                         | The calling IP address has not been whitelisted                                              | 401    |
+| **RECIPIENT_VALIDATION_ERROR**     | Request contains one or more recipients where validation failed                              | 400    |
+| **RECIPIENT_ID_ERROR**             | Request contains a duplicated message id                                                     | 400    |
+| **RECIPIENT_DELIVERABILITY_ERROR** | The request contains undeliverable messages (Neither Digital Post or Straalfors can deliver) | 400    |
 | **INVALID_JSON_BODY**          | The internal json deserialiser was unable to parse the body as valid json                        | 400    |
 | **INVALID_DATETIME**           | The provided `send_date_time` was not in the specified format                                    | 400    |
 | **BAD_DIGITAL_TEMPLATE(t)**    | The specified digital template was not valid, this error code provides the name of the template  | 400    |
@@ -133,6 +134,7 @@ The following recipient error codes may be returned by the system:
 | **DUPLICATE_MESSAGE_ID**                 | The specified message id already exists in the system (Regenerate message Id)                |
 | **MALFORMED_RECIPIENT_CPR**              | The `recipient_identifier` number did not contain 10 digits                                  |
 | **MALFORMED_RECIPIENT_CVR**              | The `recipient_identifier` number did not contain 8 digits                                   |
+| **UNDELIVERABLE_RECIPIENT_POSTAL_CODE**  | The `recipient_postal_code` field was '9999' and recipient is not enrolled with Digital Post |
 | **INVALID_RECIPIENT_MESSAGE_ID**         | The `message_id` field was not a valid [UUID](https://www.ietf.org/rfc/rfc4122.txt)          |
 | **INVALID_RECIPIENT_IDENTIFIER_SOURCE**  | The `recipient_identifier_source` field was not `CPR` or `CVR`                               |
 | **INVALID_RECIPIENT_NAME**               | The `recipient_firstname` field was empty for a `CVR` recipient                              |
