@@ -36,6 +36,18 @@ __Prod__
 | ODR/20250911/physical/IndrejstIkkeTagetStilling                      |                                                                                                       | - `date`             |
 | DLTG/20250523/digital/Graviditetsoplysninger                      | - `NyesteTermin`                                                                                                      |                     |
 | DLTG/20250523/physical/Graviditetsoplysninger                      | - `NyesteTermin`                                                                                                       |                     |
+| DDTV/20250910/digital/informationsbrev                      |                                                                                                       | - `date`                     |
+| DDTV/20250910/digital/paamindelsesbrev                      |                                                                                                       | - `date`                     |
+| DDTV/20250910/digital/bekraeftelsesbrev                      | - `organisation`                                                                                                      | - `date`                     |
+| DDTV/20250910/digital/afvisningsbrev_t1                      | - `organisation`                                                                                                      | - `date`                     |
+| DDTV/20250910/digital/afvisningsbrev_t2                      | - `organisation`                                                                                                      | - `date`                     |
+| DDTV/20250910/digital/afvisningsbrev_t3                      | - `organisation`                                                                                                      | - `date`                     |
+| DDTV/20250910/physical/informationsbrev                      |                                                                                                       | - `date`                     |
+| DDTV/20250910/physical/paamindelsesbrev                      |                                                                                                       | - `date`                     |
+| DDTV/20250910/physical/bekraeftelsesbrev                      | - `organisation`                                                                                                      | - `date`                     |
+| DDTV/20250910/physical/afvisningsbrev_t1                      | - `organisation`                                                                                                      | - `date`                     |
+| DDTV/20250910/physical/afvisningsbrev_t2                      | - `organisation`                                                                                                      | - `date`                     |
+| DDTV/20250910/physical/afvisningsbrev_t3                      | - `organisation`                                                                                                      | - `date`                     |
 
 __Test__
 | Identifier                                                                  | Mandatory Substitution Values                                                                         | Optional Substitution Values |
